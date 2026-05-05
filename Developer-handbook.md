@@ -206,6 +206,16 @@ git push origin your-branch
 
 ### Opening a pull request
 
+Before opening a PR, make sure the work is tied to a GitHub issue when appropriate.
+
+Recommended flow:
+
+1. Open or find an issue
+2. Add the correct label(s)
+3. Link it to the [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2) project board
+4. Create your branch
+5. Open a PR to `development`
+
 A pull request (PR) is created once the item is considered ready.
 Go to the repository on GitHub. You will see a banner suggesting you open a pull request for your recently pushed branch. Click it.
 
