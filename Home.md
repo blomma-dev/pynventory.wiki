@@ -1,6 +1,7 @@
-Welcome to the Pynventory wiki!
+## Welcome to the Pynventory wiki!
 
-## Everything you need to set up, write code, and contribute to this project.
+Everything you need to set up, write code, and contribute to this project.
 
-### [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
-### [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
+[Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
+
+[Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
