@@ -5,6 +5,7 @@ Everything you need to set up, write code, and contribute to this project.
 Use GitHub Issues to report bugs, suggest features, and discuss planned work:
 
 [Issues](https://github.com/blomma-dev/pynventory/issues)
+
 [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
 
 ---
