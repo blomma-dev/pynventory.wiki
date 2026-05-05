@@ -7,7 +7,11 @@ Make sure these are installed on your machine:
 - **Python** 3.8 or newer
 - **Git**
 
-Check with:
+If you are unfamilliar with Git, please read the article below for a quick summary.
+
+[What is git?](https://www.geeksforgeeks.org/git/what-is-git/)
+
+Check your installed versions with:
 
 ```bash
 python --version
@@ -16,11 +20,11 @@ git --version
 
 ---
 
-## 2. Development environment setup
+## 2. Setting up your development environment
 
 [Why do we use virtual environments and what are they?](https://pythonforengineers.com/blog/python-tip-always-use-a-virtual-environment/index.html)
 
-### 2.1 Create a virtual environment in project root folder
+### Create a virtual environment in project root folder
 
 ```bash
 python -m venv .venv
@@ -34,7 +38,10 @@ python3 -m venv .venv
 This creates a `.venv` folder in the project root. It is already in `.gitignore` so it will never be committed.
 
 
-### 2.2 Allow activation of virtual environments (Windows only)
+### Allow venv activation on Windows
+_**NOTE:** This applies only for Windows_
+
+
 Run **PowerShell** as admin and enter:
 
 ```
@@ -43,7 +50,7 @@ set-executionpolicy remotesigned
 
 
 
-### 2.3 Activate the virtual environment
+### Activate the virtual environment
 
 **Linux / macOS:**
 
@@ -66,7 +73,7 @@ source .venv/bin/activate
 Your terminal should now show `(.venv)` before the prompt. That means it is active.
 
 
-### 2.4 Install dependencies
+### Install dependencies
 
 [Click here to read about dependencies](https://realpython.com/ref/glossary/dependency/)
 
@@ -92,14 +99,20 @@ NOTE:
 - changes from your branch get merged to development, development gets merged to master once release happens
 
 
-### 3.1 If you do not have the repository yet, clone the repository
+### If you don't have the repository yet
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/blomma-dev/pynventory.git
 cd pynventory
 ```
 
-### 3.2 Branch guide
+### Git branches
+
+Read below more about branches
+
+[Why we use branches?](https://www.w3schools.com/git/git_branch.asp)
 
 The main branch of the repository is master.
 
@@ -126,7 +139,7 @@ Useful commands
 git status
 ```
 
-### 3.3 Create a branch
+### Creating a branch
 
 Name it after what you are doing. Use one of the prefixes below:
 
@@ -142,11 +155,13 @@ git checkout -b fix/delete-confirmation
 git checkout -b chore/refactor-functions
 ```
 
-### 3.4 Your work
+### Rule of thumb
 
 Write code, test it manually, and commit as you go. Commit often with clear messages. You can use either VScode git, git through terminal or for example GitHub desktop. Whatever works for you.
 
-### 3.5 Stage and commit
+### Staging and committing
+
+Create commits often, for easy rollbacking if something goes wrong. If Git is used properly it has the advantages of restoring previous stages.
 
 ```bash
 git add main.py (or whatever your modified file is named)
@@ -162,7 +177,7 @@ git commit -m "add search command with partial name matching"
 
 More on commit messages in [section 6](#6-commit-messages).
 
-### 3.6 Keep your branch up to date
+### Keeping your branch up to date
 
 If someone merged something to `master` or `development` while you were working:
 
@@ -183,27 +198,32 @@ git merge development
 
 Fix any conflicts, then commit the merge.
 
-### 3.7 Push your branch
+### Pushing your branch
 
 ```bash
 git push origin your-branch
 ```
 
-### 3.8 Open a pull request
+### Opening a pull request
 
+A pull request (PR) is created once the item is considered ready.
 Go to the repository on GitHub. You will see a banner suggesting you open a pull request for your recently pushed branch. Click it.
 
-**ALWAYS SELECT DEVELOP TO RECEIVE CHANGES FROM YOUR BRANCH**
+_**NOTE:** When creating a PR, make sure to select development as the receiving branch._
 
 Fill in the description (see [section 8](#8-pull-request-expectations)) and make sure to select a reviewer for the PR. Once ready, click submit.
 
-### 3.9 Address review feedback
+### Addressing review feedback
 
 If the reviewer requests changes, make them on the same branch, commit, and push again. The pull request updates automatically.
 
-### 3.10 Done
+### Definition of done
 
-Once a pull request is approved it can be merged by the maintainer (most likely you if you are reading this), and then your branch can be deleted. GitHub offers a button for this right on the merged PR page. _**IMPORTANT: Do not attempt to delete development or master branches**_
+Once a pull request is approved it can (and should) be merged by the creator of the pull request, and then the old branch should be deleted. 
+
+GitHub offers a button for this right on the merged PR page. _**IMPORTANT: Do not attempt to delete development or master branches**_
+
+_**Once an item/task/branch is merged to develop, it can be considered done.**_
 
 Locally, switch back to master and pull:
 
@@ -219,11 +239,8 @@ git pull origin development
 ```
 ---
 
-## 4. Git workflow — quick reference
+## 4. Git workflow - quick reference
 
-Read below more about branches
-
-[Why we use branches?](https://www.w3schools.com/git/git_branch.asp)
 
 ```bash
 # Start fresh
@@ -282,7 +299,7 @@ Bad:
 
 ## 6. Commit messages
 
-### 6.1 Format
+### Naming your commit messages
 
 A good commit message has:
 
@@ -290,7 +307,7 @@ A good commit message has:
 - Written in the imperative mood: "add search" not "added search" or "adds search".
 - A blank line, then a longer description if the change needs explaining.
 
-### 6.2 Examples
+### Examples of commit messages
 
 ```
 add search command with partial name matching
@@ -304,7 +321,7 @@ delete an ID that was not in the table. Now it checks
 first and shows a clear message.
 ```
 
-### 6.3 What to avoid
+### What to avoid
 
 - Vague messages like "update code" or "fix bug".
 - Messages longer than 50 characters for the subject.
@@ -312,11 +329,11 @@ first and shows a clear message.
 
 ---
 
-## 7. Code style
+## 7. Code quality
 
-### 7.1 Formatter
+### Ruff - The formatter
 
-We use [Ruff](https://docs.astral.sh/ruff/) for formatting and linting. It is fast, minimal, and the built-in formatter in Zed. VSCode users can install the [Ruff extension](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff).
+We use [Ruff](https://docs.astral.sh/ruff/) for formatting and linting. It is fast, minimal, and the built-in formatter in Zed. VSCode users can install the [Ruff extension](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff). Pycharm users can download it from the marketplace.
 
 Install Ruff:
 
@@ -350,7 +367,7 @@ Fix issues automatically:
 ruff check --fix .
 ```
 
-### 7.3 Editor setup
+### Setting up Ruff in your editor
 
 **VSCode** — Install the Ruff extension and add this to your settings:
 
@@ -375,7 +392,7 @@ ruff check --fix .
 
 The project's `ruff.toml` file keeps formatting the same across all editors.
 
-### 7.4 Consistency
+### Quality code and consistency
 
 Look at what is already in the project and follow the same patterns:
 
@@ -386,9 +403,15 @@ Look at what is already in the project and follow the same patterns:
 
 When you add new code, match what is around it.
 
-### 7.5 Comments
+### Commenting your code
 
-Code should explain itself most of the time. Add a comment only when something is not obvious at first glance. Keep them short.
+Your code should explain itself most of the time, but not everyone might have your skill level, therefore: 
+- Comment your code
+- Keep comments in simple language
+- Keep comments polite
+- Better quality comments -> better understanding of the codebase
+
+You can make life easier for yourself by commenting your own code properly. Even if no one else will ever see it, you’ll see it, and that’s enough reason to make it right. You’re a developer after all, so your code should be easy for you to understand as well.
 
 Avoid leaving commented-out code. If it is not used, delete it.
 
@@ -414,7 +437,7 @@ Self-review checklist before submitting:
 
 ---
 
-## 9. Testing
+## 9. Testing the code
 
 Right now testing is manual. Before opening a pull request:
 
