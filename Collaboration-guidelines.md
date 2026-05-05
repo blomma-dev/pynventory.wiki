@@ -1,5 +1,14 @@
 This page is to define how we work together on this project, best practice ways of working and more.
 
+## Project management on GitHub
+
+- [Issue tracker](https://github.com/blomma-dev/pynventory/issues)
+- [Labels](https://github.com/blomma-dev/pynventory/labels)
+- [Pynventory Development Status project board](https://github.com/users/blomma-dev/projects/2)
+
+Before starting work, check for an existing issue first.
+If you open a new issue, add the right label(s) and link it to the project board.
+
 
 ## 1. Branch-based development
 
@@ -66,20 +75,43 @@ As contributors gain experience, they may earn merge access too. If that sounds 
 
 ## 5. Communication
 
-- **Ideas, bugs, and feature requests** → post in the development/issues channel on Discord.
-- **Pull request discussions** → keep them on the PR page, you are free to ping people on Discord to gain their attention.
-- **Quick questions** → post in appropriate channel on Discord.
+We use GitHub Issues for ideas, bugs and feature requests. Discussion is currently on Discord, might move into GH discussions.
 
-Tag relevant people so nothing gets missed. You can tag people on GitHub and Discord.
+- Ideas, bugs, and feature requests → open a GitHub issue: [Issues](https://github.com/blomma-dev/pynventory/issues)
+- Pull request discussions → keep them on the PR page
+- Quick questions → open an issue with the `question` label if it needs tracking or a documented answer
+
+When you create an issue:
+
+1. Add the most relevant label(s)
+2. Link the issue to the project board: [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
+
+Common labels:
+
+- `bug` — something is broken
+- `enhancement` — new feature or improvement
+- `documentation` — docs or wiki changes
+- `question` — clarification needed
+- `good first issue` — suitable for new contributors
+- `help wanted` — extra attention is needed
+
+Tag relevant people on GitHub or Discord if you need input so nothing gets missed.
 
 ---
 
 ## 6. Discuss before you start coding
 
-For anything bigger than a small fix, post on discord. Describe what you want to do and why.
+For anything bigger than a small fix, open a GitHub issue before you start coding.
 
-This gives everyone (or those who are active) a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
+Describe:
 
+- what you want to change
+- why it should be changed
+- your rough idea for the approach
+
+Then add the appropriate label(s) and link the issue to the project board: [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
+
+This gives contributors a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
 ---
 
 ## 7. Constructive feedback
