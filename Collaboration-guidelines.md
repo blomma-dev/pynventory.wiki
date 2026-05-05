@@ -99,7 +99,7 @@ Tag relevant people on GitHub or Discord if you need input so nothing gets misse
 
 ---
 
-## 6. Discuss before you start coding
+## 6. Before you start coding
 
 For anything bigger than a small fix, open a GitHub issue before you start coding.
 This gives contributors a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
