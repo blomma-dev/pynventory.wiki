@@ -53,7 +53,7 @@ Use GitHub's review comments. Be clear and constructive.
 
 ---
 
-## 3.1 Who can merge
+## 4. Who can merge
 
 ### PR:s to development branch:
 
@@ -66,7 +66,7 @@ As contributors gain experience, they may earn merge access too. If that sounds 
 
 ---
 
-## 4. Communication
+## 5. Communication
 
 - **Ideas, bugs, and feature requests** → post in the development/issues channel on Discord.
 - **Pull request discussions** → keep them on the PR page, you are free to ping people on Discord to gain their attention.
@@ -76,7 +76,7 @@ Tag relevant people so nothing gets missed. You can tag people on GitHub and Dis
 
 ---
 
-## 5. Discuss before you start coding
+## 6. Discuss before you start coding
 
 For anything bigger than a small fix, post on discord. Describe what you want to do and why.
 
@@ -84,7 +84,7 @@ This gives everyone (or those who are active) a chance to weigh in before time i
 
 ---
 
-## 6. Constructive feedback
+## 7. Constructive feedback
 
 Code reviews are about the code, not the person.
 
