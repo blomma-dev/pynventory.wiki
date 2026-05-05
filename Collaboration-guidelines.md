@@ -23,7 +23,7 @@ When the work is done, open a pull request to merge it back.
 
 `master` and `development` stays clean and stable. Every change goes through a pull request.
 
-## 2.1 When you feel you are done with the task
+### When you feel you are done with the task
 
 - Push your branch to the remote (GitHub).
 - Open a pull request.
