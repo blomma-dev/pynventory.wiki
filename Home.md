@@ -6,9 +6,7 @@ Use GitHub Issues to report bugs, suggest features, and discuss planned work:
 
 Make sure to always update the project tracker above to match the status of your work.
 
-[Issues](https://github.com/blomma-dev/pynventory/issues)
-
-[Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
+[Issues](https://github.com/blomma-dev/pynventory/issues) | [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
 
 ---
 
