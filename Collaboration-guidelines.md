@@ -25,7 +25,7 @@ Do not commit / push towards `master` and `development`. The idea is that they s
 
 - Push your branch to the remote (GitHub).
 - Open a pull request.
-- Fill in the pull request according to instruction [Instructions](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook#8-pull-request-expectations)
+- Fill in the pull request according to [instructions](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook#8-pull-request-expectations).
 - Assign a reviewer (or many), leaving it blank might slow the process.
 - Wait for review.
 - Once your code is reviewed, you either get a green light to merge or need to fix the code.
