@@ -23,7 +23,7 @@ git --version
 
 [Why do we use virtual environments and what are they?](https://pythonforengineers.com/blog/python-tip-always-use-a-virtual-environment/index.html)
 
-### Create a virtual environment in project root folder
+### 2.1 Create a virtual environment in project root folder
 
 ```bash
 python -m venv .venv
@@ -37,7 +37,7 @@ python3 -m venv .venv
 This creates a `.venv` folder in the project root. It is already in `.gitignore` so it will never be committed.
 
 
-### Allow activation of virtual environments (Windows only)
+### 2.2 Allow activation of virtual environments (Windows only)
 Run **PowerShell** as admin and enter:
 
 ```
@@ -46,7 +46,7 @@ set-executionpolicy remotesigned
 
 
 
-### Activate the virtual environment
+### 2.3 Activate the virtual environment
 
 **Linux / macOS:**
 
@@ -69,7 +69,7 @@ source .venv/bin/activate
 Your terminal should now show `(.venv)` before the prompt. That means it is active.
 
 
-### Install dependencies
+### 2.4 Install dependencies
 
 [Click here to read about dependencies](https://realpython.com/ref/glossary/dependency/)
 
@@ -196,7 +196,7 @@ git push origin your-branch
 
 Go to the repository on GitHub. You will see a banner suggesting you open a pull request for your recently pushed branch. Click it.
 
-### ALWAYS SELECT DEVELOP TO RECEIVE CHANGES FROM YOUR BRANCH
+**ALWAYS SELECT DEVELOP TO RECEIVE CHANGES FROM YOUR BRANCH**
 
 Fill in the description (see [section 8](#8-pull-request-expectations)) and make sure to select a reviewer for the PR. Once ready, click submit.
 
@@ -285,7 +285,7 @@ Bad:
 
 ## 6. Commit messages
 
-### Format
+### 6.1 Format
 
 A good commit message has:
 
@@ -293,7 +293,7 @@ A good commit message has:
 - Written in the imperative mood: "add search" not "added search" or "adds search".
 - A blank line, then a longer description if the change needs explaining.
 
-### Examples
+### 6.2 Examples
 
 ```
 add search command with partial name matching
@@ -307,7 +307,7 @@ delete an ID that was not in the table. Now it checks
 first and shows a clear message.
 ```
 
-### What to avoid
+### 6.3 What to avoid
 
 - Vague messages like "update code" or "fix bug".
 - Messages longer than 50 characters for the subject.
@@ -317,7 +317,7 @@ first and shows a clear message.
 
 ## 7. Code style
 
-### Formatter
+### 7.1 Formatter
 
 We use [Ruff](https://docs.astral.sh/ruff/) for formatting and linting. It is fast, minimal, and the built-in formatter in Zed. VSCode users can install the [Ruff extension](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff).
 
@@ -333,7 +333,7 @@ Or directly:
 pip install ruff
 ```
 
-### Using Ruff
+### 7.2 Using Ruff
 
 Format your code:
 
@@ -353,7 +353,7 @@ Fix issues automatically:
 ruff check --fix .
 ```
 
-### Editor setup
+### 7.3 Editor setup
 
 **VSCode** — Install the Ruff extension and add this to your settings:
 
@@ -378,7 +378,7 @@ ruff check --fix .
 
 The project's `ruff.toml` file keeps formatting the same across all editors.
 
-### Consistency
+### 7.4 Consistency
 
 Look at what is already in the project and follow the same patterns:
 
@@ -389,7 +389,7 @@ Look at what is already in the project and follow the same patterns:
 
 When you add new code, match what is around it.
 
-### Comments
+### 7.5 Comments
 
 Code should explain itself most of the time. Add a comment only when something is not obvious at first glance. Keep them short.
 
