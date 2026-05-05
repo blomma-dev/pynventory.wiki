@@ -347,7 +347,7 @@ Or directly:
 pip install ruff
 ```
 
-### 7.2 Using Ruff
+### Using Ruff
 
 Format your code:
 
