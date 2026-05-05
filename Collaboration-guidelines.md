@@ -19,11 +19,11 @@ When the work is done, open a pull request to merge it back.
 
 ---
 
-## 2. No direct pushes to master or development
+## 2. No direct pushes
 
 `master` and `development` stays clean and stable. Every change goes through a pull request.
 
-### When you feel you are done with the task
+### Once the task is complete
 
 - Push your branch to the remote (GitHub).
 - Open a pull request.
