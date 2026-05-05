@@ -62,11 +62,11 @@ Use GitHub's review comments. Be clear and constructive.
 
 ## 4. Who can merge
 
-### PR:s to development branch:
+### PR:s to development branch
 
 The creator of the pull request.
 
-### PR:s to master branch:**
+### PR:s to master branch
 
 Right now only the maintainer merges pull requests. This keeps things controlled while the project is young.
 As contributors gain experience, they may earn merge access too. If that sounds like you, you are free to bring it up with the maintainer.
