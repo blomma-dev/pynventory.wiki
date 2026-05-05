@@ -111,6 +111,7 @@ Describe:
 
 Then add the appropriate label(s) and link the issue to the project board: [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
 
+
 This gives contributors a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
 ---
 
