@@ -6,6 +6,8 @@ This page is to define how we work together on this project, best practice ways 
 - [Labels](https://github.com/blomma-dev/pynventory/labels)
 - [Pynventory Development Status project board](https://github.com/users/blomma-dev/projects/2)
 
+Make sure to always update the project tracker above to match the status of your work.
+
 Before starting work, check for an existing issue first.
 If you open a new issue, add the right label(s) and link it to the project board.
 
