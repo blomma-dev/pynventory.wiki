@@ -1,6 +1,4 @@
-# Collaboration guidelines
-
-this page is to define how we work together on this project, best practice ways of working and more.
+This page is to define how we work together on this project, best practice ways of working and more.
 
 
 ## 1. Branch-based development
