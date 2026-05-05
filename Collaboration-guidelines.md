@@ -19,7 +19,7 @@ When the work is done, open a pull request to merge it back.
 
 ## 2. No direct pushes
 
-`master` and `development` stays clean and stable. Every change goes through a pull request.
+Do not commit / push towards `master` and `development`. The idea is that they stay clean and stable. Every change goes through a pull request.
 
 ### Once the task is complete
 
