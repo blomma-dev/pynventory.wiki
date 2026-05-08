@@ -14,7 +14,7 @@ If you open a new issue, add the right label(s) and link it to the project board
 
 ## 1. Branch-based development
 
-All work happens on branches. Never code or commit directly on `master` or `development`. 
+All work happens on branches. Never code or commit directly to `master`. 
 
 Create a branch for each task:
 
@@ -30,7 +30,7 @@ When the work is done, open a pull request to merge it back.
 
 ## 2. No direct pushes
 
-Do not commit / push towards `master` and `development`. The idea is that they stay clean and stable. Every change goes through a pull request.
+Do not commit / push towards `master`. The idea is that they stay clean and stable. Every change goes through a pull request.
 
 ### Once the task is complete
 
@@ -64,14 +64,9 @@ Use GitHub's review comments. Be clear and constructive.
 
 ## 4. Who can merge
 
-### PR:s to development branch
-
-The creator of the pull request.
-
 ### PR:s to master branch
 
-Right now only the maintainer merges pull requests. This keeps things controlled while the project is young.
-As contributors gain experience, they may earn merge access too. If that sounds like you, you are free to bring it up with the maintainer.
+The creator of the pull request.
 
 ---
 
