@@ -93,10 +93,9 @@ This walks you through the full process, from cloning to having your code merged
 
 
 NOTE:
-- master branch is the main "production" version
-- development happens from development branch on individual branches
+- development work happens from master branch on individual branches
 - create a branch before you make changes
-- changes from your branch get merged to development, development gets merged to master once release happens
+- changes from your branch get merged to master, release ready versions get tagged for release
 
 
 ### If you don't have the repository yet
@@ -114,21 +113,13 @@ Read below more about branches
 
 [Why we use branches?](https://www.w3schools.com/git/git_branch.asp)
 
-The main branch of the repository is master.
-
-Development work takes place from development.
-
+The main branch of the repository is `master`.
 ```bash
 git checkout master
 git pull origin master
 ```
 
-```bash
-git checkout development
-git pull origin development
-```
-
-Always start new work from an up-to-date `development`.
+Always start new work from an up-to-date `master`.
 ```bash
 git fetch
 git pull
@@ -187,14 +178,6 @@ git pull origin master
 git checkout your-branch
 git merge master
 ```
-OR
-
-```bash
-git checkout development
-git pull origin development
-git checkout your-branch
-git merge development
-```
 
 Fix any conflicts, then commit the merge.
 
@@ -214,12 +197,10 @@ Recommended flow:
 2. Add the correct label(s)
 3. Link it to the [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2) project board
 4. Create your branch
-5. Open a PR to `development`
+5. Open a PR to `master`
 
 A pull request (PR) is created once the item is considered ready.
 Go to the repository on GitHub. You will see a banner suggesting you open a pull request for your recently pushed branch. Click it.
-
-_**NOTE:** When creating a PR, make sure to select development as the receiving branch._
 
 Fill in the description (see [section 8](#8-pull-request-expectations)) and make sure to select a reviewer for the PR. Once ready, click submit.
 
@@ -231,7 +212,7 @@ If the reviewer requests changes, make them on the same branch, commit, and push
 
 Once a pull request is approved it can (and should) be merged by the creator of the pull request, and then the old branch should be deleted. 
 
-GitHub offers a button for this right on the merged PR page. _**IMPORTANT: Do not attempt to delete development or master branches**_
+GitHub offers a button for this right on the merged PR page.
 
 _**Once an item/task/branch is merged to develop, it can be considered done.**_
 
@@ -241,12 +222,7 @@ Locally, switch back to master and pull:
 git checkout master
 git pull origin master
 ```
-OR
 
-```bash
-git checkout development
-git pull origin development
-```
 ---
 
 ## 4. Git workflow - quick reference
@@ -256,10 +232,6 @@ git pull origin development
 # Start fresh
 git checkout master
 git pull origin master
-
-# Start from development
-git checkout development
-git pull origin development
 
 # Branch and work
 git checkout -b feature/your-thing
@@ -274,12 +246,6 @@ git push origin feature/your-thing
 # After merge
 git checkout master
 git pull origin master
-
-OR
-
-git checkout development
-git pull origin development
-```
 
 ---
 
