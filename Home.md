@@ -14,4 +14,6 @@ Make sure to always update the project tracker above to match the status of your
 
 [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
 
+[Release Guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
+
 [Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links)
