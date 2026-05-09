@@ -1,10 +1,10 @@
 ## Start here
 
-- [Home](https://github.com/blomma-dev/pynventory/wiki)
-- [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
-- [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
-- [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
-- [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
+### [Home](https://github.com/blomma-dev/pynventory/wiki)
+### [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
+### [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
+### [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
+### [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
 
 ## Contributing
 
