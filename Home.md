@@ -30,7 +30,11 @@ For more detail, see the [Project roadmap](https://github.com/blomma-dev/pynvent
 
 ## Project management
 
-Use GitHub Issues to report bugs, suggest features, ask tracked questions, and discuss planned work. Before starting work, check whether an issue already exists.
+Use GitHub Issues to report bugs, suggest features, ask tracked questions, and discuss planned work. Before starting work, check whether an issue already exists. 
+
+[Issues](https://github.com/blomma-dev/pynventory/issues) · [Labels](https://github.com/blomma-dev/pynventory/labels) · [Project board](https://github.com/users/blomma-dev/projects/2)
 
 If a decision affects future contributors, document it in the wiki or link to the GitHub issue where the decision was made.
+
+
 
