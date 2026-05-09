@@ -1,4 +1,4 @@
-This page is to define how we work together on this project, best practice ways of working and more.
+This page defines how we work together on Pynventory.
 
 ## Project management on GitHub
 
@@ -6,11 +6,7 @@ This page is to define how we work together on this project, best practice ways 
 - [Labels](https://github.com/blomma-dev/pynventory/labels)
 - [Pynventory Development Status project board](https://github.com/users/blomma-dev/projects/2)
 
-Make sure to always update the project tracker above to match the status of your work.
-
-Before starting work, check for an existing issue first.
-If you open a new issue, add the right label(s) and link it to the project board.
-
+Keep the project board updated so it matches the status of your work.
 
 ## 1. Branch-based development
 
@@ -40,19 +36,19 @@ Manual branch names are also allowed when needed. Use:
 
 ## 2. No direct pushes
 
-Do not commit / push towards `master`. The idea is that they stay clean and stable. Every change goes through a pull request.
+Do not commit or push directly to `master`. Keep it clean and stable by sending every change through a pull request.
 
 ### Once the task is complete
 
 - Push your branch to the remote (GitHub).
 - Open a pull request.
-- Fill in the pull request according to [instructions](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook#8-pull-request-expectations).
-- Assign a reviewer (or many), leaving it blank might slow the process.
+- Fill in the pull request according to the [pull request expectations](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook#6-pull-request-expectations).
+- Assign at least one reviewer. Leaving it blank might slow the process.
 - Wait for review.
-- Once your code is reviewed, you either get a green light to merge or need to fix the code.
-- Any feedback will be given as comments and relevant code highlighted.
+- Once your code is reviewed, you either get a green light to merge or need to make changes.
+- Feedback should be given as GitHub comments on the pull request or relevant code.
 - Once you have permission to merge, you are free to proceed.
-- When merge is complete, delete the branch you were working on.
+- When the merge is complete, delete the branch you were working on.
 
 ---
 
@@ -74,24 +70,23 @@ Use GitHub's review comments. Be clear and constructive.
 
 ## 4. Who can merge
 
-### PR:s to master branch
+### PRs to master branch
 
-The creator of the pull request.
+After approval, the pull request author merges their own pull request unless the team agrees otherwise.
 
 ---
 
 ## 5. Communication
 
-We use GitHub Issues for ideas, bugs, tasks, feature requests and creating branches. Discussion is currently on Discord, might move into GH discussions.
+Use GitHub Issues for ideas, bugs, tasks, feature requests, and branch creation. Team discussion currently happens on Discord, but may move to GitHub Discussions later.
 
 - Ideas, bugs, and feature requests → open a GitHub issue: [Issues](https://github.com/blomma-dev/pynventory/issues)
 - Pull request discussions → keep them on the PR page
 - Quick questions → open an issue with the `question` label if it needs tracking or a documented answer
 
-When you create an issue:
+When you create an issue, add the most relevant label and link it to the project board.
 
-1. Add the most relevant label(s)
-2. Link the issue to the project board: [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
+Project board: [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
 
 Common labels:
 
@@ -109,7 +104,7 @@ Tag relevant people on GitHub or Discord if you need input so nothing gets misse
 ## 6. Before you start coding
 
 For all work, open a GitHub issue before you start coding.
-This keeps transparency in work done and contributors a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
+This keeps the work visible and gives contributors a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
 
 Describe:
 
@@ -117,7 +112,7 @@ Describe:
 - why it should be changed
 - your rough idea for the approach
 
-Then add the appropriate label(s) and link the issue to the project board: [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
+Then add the appropriate label and link the issue to the project board.
 
 ---
 

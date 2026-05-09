@@ -6,12 +6,25 @@ The goal is to get the app running locally so you can test changes before openin
 
 You need:
 
-- Python installed
+- Python 3.8 or newer installed
 - Git installed
 - access to the Pynventory repository
 - a terminal or command prompt
 
 If you are new to Python or Git, see the [Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links) page.
+
+Check your installed versions:
+
+```bash
+python --version
+git --version
+```
+
+If `python` does not work, try:
+
+```bash
+python3 --version
+```
 
 ## Clone the repository
 
@@ -48,6 +61,12 @@ On Windows PowerShell:
 
 ```powershell
 .venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks activation, run PowerShell as administrator and enter:
+
+```powershell
+set-executionpolicy remotesigned
 ```
 
 On Windows Command Prompt:
@@ -117,6 +136,14 @@ This file contains local development data. It should not be included in pull req
 
 If `products.db` appears in `git status`, do not commit it.
 
+To create a fresh database, run:
+
+```bash
+python database.py
+```
+
+If you need to reset local development data, delete `products.db` and run `python database.py` again.
+
 ## Common setup problems
 
 ### Python command not found
@@ -129,7 +156,7 @@ You may also need to install Python or add it to your system path.
 
 On Windows PowerShell, script execution settings may block activation.
 
-Ask for help if this happens. Do not spend too long stuck on environment setup.
+See the activation command above. Ask for help if it still does not work. Do not spend too long stuck on environment setup.
 
 ### Ruff command not found
 

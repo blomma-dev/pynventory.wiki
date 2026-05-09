@@ -1,114 +1,34 @@
+This page explains the day-to-day workflow for contributing to Pynventory.
 
+Before using this handbook, make sure you can run the project locally:
 
-## 1. Prerequisites
+- follow the [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup) guide
+- [configure your Git credentials](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
 
-Make sure these are installed on your machine:
+If you are unfamiliar with Git, read this short introduction first:
 
-- **Python** 3.8 or newer
-- **Git**
+[What is Git?](https://www.geeksforgeeks.org/git/what-is-git/)
 
-If you are unfamilliar with Git, please read the article below for a quick summary.
-
-[What is git?](https://www.geeksforgeeks.org/git/what-is-git/)
-
-Check your installed versions with:
+To configure your Git identity, replace the example values with your own information:
 
 ```bash
-python --version
-git --version
+git config --global user.name "John Doe"
+git config --global user.email johndoe@example.com
 ```
 
-### Make sure your Git credentials are configured
+Do not use your personal email address if you want to keep it private. GitHub can provide a private email address for commits: [Setting up your commit email address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
 
-To configure your git credentials, enter your information as below, replacing John Doe with your own information.
+## 1. Git workflow - full tutorial
 
-**IMPORTANT:** Do not enter your personal email address, use a linked email address provided by GitHub, see more below:
+This walks you through the full process, from cloning to having your code merged. If you already know Git, skip ahead to the [quick reference](#2-git-workflow---quick-reference).
 
-[Setting up your commit email address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
+Note:
 
-```git config --global user.name "John Doe"```
-
-```git config --global user.email johndoe@example.com```
-
----
-
-## 2. Setting up your development environment
-
-[Why do we use virtual environments and what are they?](https://pythonforengineers.com/blog/python-tip-always-use-a-virtual-environment/index.html)
-
-### Create a virtual environment in project root folder
-
-```bash
-python -m venv .venv
-```
-OR if you get an error message:
-
-```bash
-python3 -m venv .venv
-```
-
-This creates a `.venv` folder in the project root. It is already in `.gitignore` so it will never be committed.
-
-
-### Allow venv activation on Windows
-_**NOTE:** This applies only for Windows_
-
-
-Run **PowerShell** as admin and enter:
-
-```
-set-executionpolicy remotesigned
-```
-
-
-
-### Activate the virtual environment
-
-**Linux / macOS:**
-
-```bash
-source .venv/bin/activate
-```
-
-**Windows (Command Prompt):**
-
-```cmd
-.venv\Scripts\activate
-```
-
-**Windows (PowerShell):**
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-Your terminal should now show `(.venv)` before the prompt. That means it is active.
-
-
-### Install dependencies
-
-[Click here to read about dependencies](https://realpython.com/ref/glossary/dependency/)
-
-Install the project's development tools:
-
-```bash
-pip install -r requirements.txt
-```
-
-Currently this only includes Ruff, the formatter and linter. The project itself uses only the Python standard library.
-
----
-
-## 3. Git workflow — full tutorial
-
-This walks you through the full process, from cloning to having your code merged. If you already know git, skip ahead to the [quick reference](#4-git-workflow--quick-reference).
-
-
-NOTE:
-- development work happens from master branch on individual branches
+- development work starts from `master` and happens on individual branches
 - branches should **only** be created from [issues](https://github.com/blomma-dev/pynventory/issues)
 - to create a branch, you should [create a new issue](https://github.com/blomma-dev/pynventory/issues/new/choose)
-- changes from your branch get merged to master, release ready versions get tagged for release
+- changes from your branch get merged to `master`
+- release-ready versions get tagged for release
 
 
 ### If you don't have the repository yet
@@ -122,23 +42,26 @@ cd pynventory
 
 ### Git branches
 
-Read below more about branches
+Read more about branches:
 
 [Why we use branches?](https://www.w3schools.com/git/git_branch.asp)
 
 The main branch of the repository is `master`.
+
 ```bash
 git checkout master
 git pull origin master
 ```
 
 Always start new work from an up-to-date `master`.
+
 ```bash
 git fetch
 git pull
 ```
 
-Useful commands
+Useful command:
+
 ```bash
 git status
 ```
@@ -172,11 +95,11 @@ git checkout -b chore/refactor-functions
 
 ### Rule of thumb
 
-Write code, test it manually, and commit as you go. Commit often with clear messages. You can use either VScode git, git through terminal or for example GitHub desktop. Whatever works for you.
+Write code, test it manually, and commit as you go. Commit often with clear messages. You can use VS Code, Git in the terminal, GitHub Desktop, or another Git tool that works well for you.
 
 ### Staging and committing
 
-Create commits often, for easy rollbacking if something goes wrong. If Git is used properly it has the advantages of restoring previous stages.
+Create commits often, so it is easier to roll back if something goes wrong. If Git is used properly, it makes it possible to restore earlier versions of your work.
 
 ```bash
 git add main.py (or whatever your modified file is named)
@@ -190,7 +113,7 @@ git add .
 git commit -m "add search command with partial name matching"
 ```
 
-More on commit messages in [section 6](#6-commit-messages).
+More on commit messages in [section 4](#4-commit-messages).
 
 ### Keeping your branch up to date
 
@@ -204,6 +127,8 @@ git merge master
 ```
 
 Fix any conflicts, then commit the merge.
+
+If you are new to Git or unsure how to handle a conflict, ask for help before continuing.
 
 ### Pushing your branch
 
@@ -226,7 +151,16 @@ Recommended flow:
 A pull request (PR) is created once the item is considered ready.
 Go to the repository on GitHub. You will see a banner suggesting you open a pull request for your recently pushed branch. Click it.
 
-Fill in the description (see [section 8](#8-pull-request-expectations)) and make sure to select a reviewer for the PR. Once ready, click submit.
+Fill in the description (see [section 6](#6-pull-request-expectations)) and make sure to select a reviewer for the PR. Once ready, click submit.
+
+Before opening a pull request, check:
+
+- `git status` only shows files that belong to your change
+- `products.db` is not included
+- the app starts with `python main.py`
+- you manually tested the behavior you changed
+- Ruff has been run on your change
+- the pull request links to the relevant issue
 
 ### Addressing review feedback
 
@@ -249,7 +183,7 @@ git pull origin master
 
 ---
 
-## 4. Git workflow - quick reference
+## 2. Git workflow - quick reference
 
 ```bash
 # Start fresh
@@ -275,13 +209,13 @@ git pull origin master
 ```
 ---
 
-## 5. Branch naming
+## 3. Branch naming
 
 Branch names are automatically created when creating a branch from an [issue](https://github.com/blomma-dev/pynventory/issues).
 
 ---
 
-## 6. Commit messages
+## 4. Commit messages
 
 ### Naming your commit messages
 
@@ -313,11 +247,11 @@ first and shows a clear message.
 
 ---
 
-## 7. Code quality
+## 5. Code quality
 
 ### Ruff - The formatter
 
-We use [Ruff](https://docs.astral.sh/ruff/) for formatting and linting. It is fast, minimal, and the built-in formatter in Zed. VSCode users can install the [Ruff extension](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff). Pycharm users can download it from the marketplace.
+We use [Ruff](https://docs.astral.sh/ruff/) for formatting and linting. It is fast, minimal, and the built-in formatter in Zed. VS Code users can install the [Ruff extension](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff). PyCharm users can download it from the marketplace.
 
 Install Ruff:
 
@@ -353,7 +287,7 @@ ruff check --fix .
 
 ### Setting up Ruff in your editor
 
-**VSCode** — Install the Ruff extension and add this to your settings:
+**VS Code** — Install the Ruff extension and add this to your settings:
 
 ```json
 {
@@ -389,19 +323,15 @@ When you add new code, match what is around it.
 
 ### Commenting your code
 
-Your code should explain itself most of the time, but not everyone might have your skill level, therefore: 
-- Comment your code
-- Keep comments in simple language
-- Keep comments polite
-- Better quality comments -> better understanding of the codebase
+Your code should explain itself most of the time, but comments are helpful when they explain why something is done.
 
-You can make life easier for yourself by commenting your own code properly. Even if no one else will ever see it, you’ll see it, and that’s enough reason to make it right. You’re a developer after all, so your code should be easy for you to understand as well.
+Use comments when they make the code easier to understand. Keep them short, simple, and polite.
 
 Avoid leaving commented-out code. If it is not used, delete it.
 
 ---
 
-## 8. Pull request expectations
+## 6. Pull request expectations
 
 [Click here to read about pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
@@ -421,7 +351,7 @@ Self-review checklist before submitting:
 
 ---
 
-## 9. Testing the code
+## 7. Testing the code
 
 Right now testing is manual. Before opening a pull request:
 
@@ -433,7 +363,7 @@ Automated tests may be added later. When they are, they must pass before merging
 
 ---
 
-## 10. Database notes
+## 8. Database notes
 
 The project uses SQLite for now.
 
@@ -447,4 +377,3 @@ python database.py
 ```
 
 If you need to start over, delete your local `products.db` file and run the command again.
-
