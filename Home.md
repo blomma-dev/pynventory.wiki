@@ -4,23 +4,21 @@ Use this wiki to get the app running, make safe contributions, and follow the pr
 
 ## Start here
 
-New contributors should start with these pages:
-
-1. [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
-2. [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
-3. [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
-4. [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
-
+New contributors should start with these pages. 
 This path takes you from setup to a small tested pull request.
 
-## Contributor workflow
-
 Most work should start from a GitHub issue, happen on a branch, and be merged through a pull request.
+> 1. [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
+> 2. [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
+> 3. [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
+> 4. [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
+> 5. [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
 
-- [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
-- [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
-- [Code style and quality guide](https://github.com/blomma-dev/pynventory/wiki/Code-style-and-quality-guide)
-- [Release guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
+
+Useful pages to read when starting work here:
+> - [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
+> - [Code style and quality guide](https://github.com/blomma-dev/pynventory/wiki/Code-style-and-quality-guide)
+> - [Release guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
 
 ## Current project phase
 
