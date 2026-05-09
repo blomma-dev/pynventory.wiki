@@ -1,5 +1,3 @@
-# Your first contribution
-
 This page walks you through making your first contribution to Pynventory.
 
 The goal is not to do something big. The goal is to make one small, clear change, open a pull request, and learn the project workflow.
