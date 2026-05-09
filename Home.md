@@ -53,7 +53,6 @@ Before starting work, check whether an issue already exists. If none exists, cre
 Use these pages when you need background information:
 
 - [Project roadmap](https://github.com/blomma-dev/pynventory/wiki/Project-roadmap)
-- [Inventory domain notes](https://github.com/blomma-dev/pynventory/wiki/Inventory-domain-notes)
 - [Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links)
 - [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting)
 
