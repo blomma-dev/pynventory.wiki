@@ -145,16 +145,30 @@ git status
 
 ### Creating a branch
 
-Branches should **only** be created from [issues](https://github.com/blomma-dev/pynventory/issues).
-To create a branch, you should [create a new issue](https://github.com/blomma-dev/pynventory/issues/new/choose).
+The recommended way to create a branch is from a GitHub issue.
 
-After you have created the corresponding issue, you will find "Development" in the right sidebar, then:
-1. Click `Create a branch`
-2. Click `create branch` (no need to mody defaults)
-3. The branch will be created and named automatically
-4. Copy the terminal commands on popup
-5. Paste the commands in terminal to checkout the new branch
+1. Open or find the issue for the work.
+2. In the issue sidebar, find **Development**.
+3. Click **Create a branch**.
+4. Keep the suggested branch name unless there is a clear reason to change it.
+5. Copy the commands GitHub shows.
+6. Run those commands in your terminal.
 
+This keeps branches connected to issues and makes the project easier to follow.
+
+If you need to create a branch manually, use one of these prefixes:
+
+- `feature/` - new functionality
+- `fix/` - bug fixes
+- `chore/` - cleanup, refactoring, documentation
+
+Examples:
+
+```bash
+git checkout -b feature/search-by-name
+git checkout -b fix/delete-confirmation
+git checkout -b chore/refactor-functions
+```
 
 ### Rule of thumb
 
