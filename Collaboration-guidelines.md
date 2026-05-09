@@ -16,11 +16,17 @@ If you open a new issue, add the right label(s) and link it to the project board
 
 All work happens on branches. Never code or commit directly to `master`. 
 
-Create a branch for each task:
+### Creating a branch
 
-```
-git checkout -b "feature/your-new-feature"
-```
+Branches should **only** be created from [issues](https://github.com/blomma-dev/pynventory/issues).
+To create a branch, you should [create a new issue](https://github.com/blomma-dev/pynventory/issues/new/choose).
+
+After you have created the corresponding issue, you will find "Development" in the right sidebar, then:
+1. Click `Create a branch`
+2. Click `create branch` (no need to mody defaults)
+3. The branch will be created and named automatically
+4. Copy the terminal commands on popup
+5. Paste the commands in terminal
 
 When the work is done, open a pull request to merge it back.
 
@@ -72,7 +78,7 @@ The creator of the pull request.
 
 ## 5. Communication
 
-We use GitHub Issues for ideas, bugs and feature requests. Discussion is currently on Discord, might move into GH discussions.
+We use GitHub Issues for ideas, bugs, tasks, feature requests and creating branches. Discussion is currently on Discord, might move into GH discussions.
 
 - Ideas, bugs, and feature requests → open a GitHub issue: [Issues](https://github.com/blomma-dev/pynventory/issues)
 - Pull request discussions → keep them on the PR page
@@ -86,7 +92,7 @@ When you create an issue:
 Common labels:
 
 - `bug` — something is broken
-- `enhancement` — new feature or improvement
+- `new feature` — new feature or improvement
 - `documentation` — docs or wiki changes
 - `question` — clarification needed
 - `good first issue` — suitable for new contributors
@@ -98,8 +104,8 @@ Tag relevant people on GitHub or Discord if you need input so nothing gets misse
 
 ## 6. Before you start coding
 
-For anything bigger than a small fix, open a GitHub issue before you start coding.
-This gives contributors a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
+For all work, open a GitHub issue before you start coding.
+This keeps transparency in work done and contributors a chance to weigh in before time is spent on code. It avoids wasted work and keeps the project moving in one direction.
 
 Describe:
 
