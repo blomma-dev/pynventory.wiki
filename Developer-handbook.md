@@ -237,17 +237,18 @@ git pull origin master
 
 ## 4. Git workflow - quick reference
 
-
-```bash
 # Start fresh
+```
 git checkout master
 git pull origin master
+```
 
 # Branch and work
+```
 git checkout your-branch
 # ... write code ...
 git add .
-git commit -m "what you did"
+git commit -m "what you did"```
 
 # Push and PR
 git push origin feature/your-thing
@@ -256,7 +257,7 @@ git push origin feature/your-thing
 # After merge
 git checkout master
 git pull origin master
-
+```
 ---
 
 ## 5. Branch naming
