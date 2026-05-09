@@ -24,7 +24,7 @@ After you have created the corresponding issue, you will find "Development" in t
 2. Click `create branch` (no need to mody defaults)
 3. The branch will be created and named automatically
 4. Copy the terminal commands on popup
-5. Paste the commands in terminal
+5. Paste the commands in terminal to checkout the new branch
 
 When the work is done, open a pull request to merge it back.
 
