@@ -14,21 +14,27 @@ If you open a new issue, add the right label(s) and link it to the project board
 
 ## 1. Branch-based development
 
-All work happens on branches. Never code or commit directly to `master`. 
+All work happens on branches. Never code or commit directly to `master`.
 
-Branches should **only** be created from [issues](https://github.com/blomma-dev/pynventory/issues).
-To create a branch, you should [create a new issue](https://github.com/blomma-dev/pynventory/issues/new/choose).
+Branches should be connected to GitHub issues whenever possible.
 
-After you have created the corresponding issue, you will find "Development" in the right sidebar, then:
-1. Click `Create a branch`
-2. Click `create branch` (no need to mody defaults)
-3. The branch will be created and named automatically
-4. Copy the terminal commands on popup
-5. Paste the commands in terminal to checkout the new branch
+Recommended flow:
 
-When the work is done, open a pull request to merge it back.
+1. Check if an issue already exists.
+2. If no issue exists, create one.
+3. Add the correct label.
+4. Link the issue to the project board.
+5. Create the branch from the issue's **Development** section.
+6. Work on that branch.
+7. Open a pull request back to `master`.
 
-[Why we use branches?](https://www.w3schools.com/git/git_branch.asp)
+When GitHub creates the branch name automatically, keep the default name unless there is a clear reason to change it.
+
+Manual branch names are also allowed when needed. Use:
+
+- `feature/` for new functionality
+- `fix/` for bug fixes
+- `chore/` for cleanup, refactoring, or documentation
 
 ---
 
