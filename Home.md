@@ -34,7 +34,3 @@ Use GitHub Issues to report bugs, suggest features, ask tracked questions, and d
 
 If a decision affects future contributors, document it in the wiki or link to the GitHub issue where the decision was made.
 
-- [Issues](https://github.com/blomma-dev/pynventory/issues)
-- [Labels](https://github.com/blomma-dev/pynventory/labels)
-- [Project board](https://github.com/users/blomma-dev/projects/2)
-
