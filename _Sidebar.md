@@ -1,25 +1,25 @@
-## Start here
+### Start here
 - [Home](https://github.com/blomma-dev/pynventory/wiki)
 - [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
 - [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
 - [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
 - [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
 
-## Contributing
+### Contributing
 
 - [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
 - [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
 - [Code style and quality guide](https://github.com/blomma-dev/pynventory/wiki/Code-style-and-quality-guide)
 - [Release guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
 
-## Project
+### Project
 
 - [Project roadmap](https://github.com/blomma-dev/pynventory/wiki/Project-roadmap)
 - [Inventory domain notes](https://github.com/blomma-dev/pynventory/wiki/Inventory-domain-notes)
 - [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting)
 - [Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links)
 
-## GitHub
+### GitHub
 
 - [Repository](https://github.com/blomma-dev/pynventory)
 - [Issues](https://github.com/blomma-dev/pynventory/issues)
