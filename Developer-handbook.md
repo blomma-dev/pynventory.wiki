@@ -18,6 +18,18 @@ python --version
 git --version
 ```
 
+### Make sure your Git credentials are configured
+
+To configure your git credentials, enter your information as below, replacing John Doe with your own information.
+
+**IMPORTANT:** Do not enter your personal email address, use a linked email address provided by GitHub, see more below:
+
+[Setting up your commit email address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
+
+```git config --global user.name "John Doe"```
+
+```git config --global user.email johndoe@example.com```
+
 ---
 
 ## 2. Setting up your development environment
@@ -94,7 +106,8 @@ This walks you through the full process, from cloning to having your code merged
 
 NOTE:
 - development work happens from master branch on individual branches
-- create a branch before you make changes
+- branches should **only** be created from [issues](https://github.com/blomma-dev/pynventory/issues)
+- to create a branch, you should [create a new issue](https://github.com/blomma-dev/pynventory/issues/new/choose)
 - changes from your branch get merged to master, release ready versions get tagged for release
 
 
@@ -132,19 +145,16 @@ git status
 
 ### Creating a branch
 
-Name it after what you are doing. Use one of the prefixes below:
+Branches should **only** be created from [issues](https://github.com/blomma-dev/pynventory/issues).
+To create a branch, you should [create a new issue](https://github.com/blomma-dev/pynventory/issues/new/choose).
 
-- `feature/` — new functionality
-- `fix/` — bug fixes
-- `chore/` — cleanup, refactoring, docs
+After you have created the corresponding issue, you will find "Development" in the right sidebar, then:
+1. Click `Create a branch`
+2. Click `create branch` (no need to mody defaults)
+3. The branch will be created and named automatically
+4. Copy the terminal commands on popup
+5. Paste the commands in terminal
 
-Examples:
-
-```bash
-git checkout -b feature/search-by-name
-git checkout -b fix/delete-confirmation
-git checkout -b chore/refactor-functions
-```
 
 ### Rule of thumb
 
@@ -189,7 +199,7 @@ git push origin your-branch
 
 ### Opening a pull request
 
-Before opening a PR, make sure the work is tied to a GitHub issue when appropriate.
+Before opening a PR, make sure the work is tied to a GitHub issue, pull requests should always be linked to an issue.
 
 Recommended flow:
 
@@ -234,7 +244,7 @@ git checkout master
 git pull origin master
 
 # Branch and work
-git checkout -b feature/your-thing
+git checkout your-branch
 # ... write code ...
 git add .
 git commit -m "what you did"
@@ -251,25 +261,7 @@ git pull origin master
 
 ## 5. Branch naming
 
-Stick to these prefixes so anyone can tell what a branch is for at a glance:
-
-|    Prefix      | Use for                    |
-|----------------|----------------------------|
-|   `feature/`   | New functionality          |
-|   `fix/`       | Bug fixes                  |
-|   `chore/`     | Refactoring, cleanup, docs |
-
-Keep the name short and descriptive. Lowercase, hyphens for spaces.
-
-Good:
-- `feature/search-by-brand`
-- `fix/empty-name-crash`
-- `chore/split-functions-file`
-
-Bad:
-- `mybranch`
-- `stuff`
-- `FeatureSearchByBrand`
+Branch names are automatically created when creating a branch from an [issue](https://github.com/blomma-dev/pynventory/issues).
 
 ---
 
@@ -401,7 +393,7 @@ When you open a pull request, include:
 
 1. **What you did** — a short summary of the change.
 2. **Why** — what problem does it solve?
-3. **Link to the `todo.md` item** — if your change relates to one.
+3. **Link to the relevant issue**.
 4. **How you tested it** — what did you try to make sure it works?
 
 Self-review checklist before submitting:
