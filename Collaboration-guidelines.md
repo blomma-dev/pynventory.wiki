@@ -16,8 +16,6 @@ If you open a new issue, add the right label(s) and link it to the project board
 
 All work happens on branches. Never code or commit directly to `master`. 
 
-### Creating a branch
-
 Branches should **only** be created from [issues](https://github.com/blomma-dev/pynventory/issues).
 To create a branch, you should [create a new issue](https://github.com/blomma-dev/pynventory/issues/new/choose).
 
