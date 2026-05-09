@@ -180,7 +180,7 @@ More on commit messages in [section 6](#6-commit-messages).
 
 ### Keeping your branch up to date
 
-If someone merged something to `master` or `development` while you were working:
+If someone merged something to `master` while you were working:
 
 ```bash
 git checkout master
@@ -224,7 +224,7 @@ Once a pull request is approved it can (and should) be merged by the creator of 
 
 GitHub offers a button for this right on the merged PR page.
 
-_**Once an item/task/branch is merged to develop, it can be considered done.**_
+_**Once an item/task/branch is merged, it can be considered done.**_
 
 Locally, switch back to master and pull:
 
