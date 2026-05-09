@@ -1,19 +1,33 @@
 ## Welcome to the Pynventory wiki!
 
-### Everything you need to set up, write code, and contribute to this project.
+Everything you need to set up, write code, and contribute to this project.
 
-Use GitHub Issues to report bugs, suggest features, and discuss planned work:
+The goal is to practice real software development workflows in a supportive environment: issues, branches, pull requests, code review, releases, and teamwork.
 
-Make sure to always update the project tracker above to match the status of your work.
+## Start here
 
-[Issues](https://github.com/blomma-dev/pynventory/issues) -- [Pynventory Development Status](https://github.com/users/blomma-dev/projects/2)
+- [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
+- [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
+- [Release guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
+- [Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links)
 
----
+## Current project phase
 
-[Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
+Right now, the project is focused on improving the terminal-based inventory app before moving toward a web interface.
 
-[Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
+Current priorities:
 
-[Release Guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
+- improve inventory behavior
+- add quantity and selling features
+- add search and better list output
+- introduce simple automated tests
+- keep the contributor workflow clear and beginner-friendly
 
-[Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links)
+## Project management
+
+Use GitHub Issues to report bugs, suggest features, and discuss planned work.
+
+- [Issues](https://github.com/blomma-dev/pynventory/issues)
+- [Project board](https://github.com/users/blomma-dev/projects/2)
+
+Before starting work, check for an existing issue. If none exists, create one and link it to the project board.
