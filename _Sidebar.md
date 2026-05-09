@@ -1,5 +1,3 @@
-# Pynventory wiki
-
 ## Start here
 
 - [Home](https://github.com/blomma-dev/pynventory/wiki)
