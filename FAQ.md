@@ -10,9 +10,7 @@ Small typo fixes may be simple, but creating an issue is still preferred for tra
 
 ## Can I create my own issue?
 
-Yes.
-
-If you find a bug, have an idea, or notice documentation that could be improved, create an issue.
+Yes. If you find a bug, have an idea, or notice documentation that could be improved, create an issue.
 
 When creating an issue:
 
