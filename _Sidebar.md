@@ -25,4 +25,4 @@
 - [Issues](https://github.com/blomma-dev/pynventory/issues)
 - [Project board](https://github.com/users/blomma-dev/projects/2)
 
-
+ 
