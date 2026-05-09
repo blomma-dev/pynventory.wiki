@@ -251,24 +251,25 @@ git pull origin master
 
 ## 4. Git workflow - quick reference
 
+```bash
 # Start fresh
-```
 git checkout master
 git pull origin master
-```
 
 # Branch and work
-```
-git checkout your-branch
-# ... write code ...
+git checkout -b feature/your-thing
+
+# Stage and commit
 git add .
-git commit -m "what you did"```
+git commit -m "describe what you changed"
 
-# Push and PR
+# Push and open a PR
 git push origin feature/your-thing
-# ... open pull request on GitHub ...
+```
 
-# After merge
+After the pull request is merged:
+
+```bash
 git checkout master
 git pull origin master
 ```
@@ -434,13 +435,16 @@ Automated tests may be added later. When they are, they must pass before merging
 
 ## 10. Database notes
 
-The project uses SQLite for now as database, read  more about SQLite: [click here to read more about SQLite](https://www.sqlitetutorial.net/what-is-sqlite/).
+The project uses SQLite for now.
 
-- The database file is `products.db`. It is already in `.gitignore`. Do not commit it.
+- The database file is `products.db`.
+- `products.db` is local development data and should not be committed.
+- If `products.db` appears as modified in Git after running the app, do not include it in your pull request.
 - To create a fresh database, run:
 
 ```bash
 python database.py
 ```
 
-- If you ever need to start over, delete `products.db` and run that command again.
+If you need to start over, delete your local `products.db` file and run the command again.
+
