@@ -63,17 +63,19 @@ Check that:
 - you are inside the project folder
 - your virtual environment is active
 - requirements are installed
-- you are running `python main.py`
+- you are running `python -m pynventory.main` from the repository root
 
 If the app prints an error, copy the full error message when asking for help.
 
-## products.db appears as modified
+## data/products.db appears as modified
 
-The app uses a local SQLite database file named `products.db`.
+The app uses a local SQLite database file named `data/products.db`.
 
 Running the app may change this file.
 
-Do not include `products.db` in your pull request.
+The `data/` folder is tracked with `data/.gitkeep`, but `data/products.db` is local development data.
+
+Do not include `data/products.db` in your pull request.
 
 Before committing, check:
 
@@ -81,14 +83,14 @@ Before committing, check:
 git status
 ```
 
-If `products.db` appears, leave it unstaged.
+If `data/products.db` appears, leave it unstaged.
 
 ## I committed the wrong file
 
 If you accidentally staged a file but have not committed yet, unstage it:
 
 ```bash
-git restore --staged products.db
+git restore --staged data/products.db
 ```
 
 If you already committed, ask for help before trying to fix Git history.

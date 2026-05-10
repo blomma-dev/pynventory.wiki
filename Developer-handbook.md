@@ -102,7 +102,7 @@ Write code, test it manually, and commit as you go. Commit often with clear mess
 Create commits often, so it is easier to roll back if something goes wrong. If Git is used properly, it makes it possible to restore earlier versions of your work.
 
 ```bash
-git add main.py (or whatever your modified file is named)
+git add pynventory/main.py (or whatever your modified file is named)
 git commit -m "add search command"
 ```
 
@@ -156,8 +156,8 @@ Fill in the description (see [section 6](#6-pull-request-expectations)) and make
 Before opening a pull request, check:
 
 - `git status` only shows files that belong to your change
-- `products.db` is not included
-- the app starts with `python main.py`
+- `data/products.db` is not included
+- the app starts with `python -m pynventory.main` from the repository root
 - you manually tested the behavior you changed
 - Ruff has been run on your change
 - the pull request links to the relevant issue
@@ -355,7 +355,7 @@ Self-review checklist before submitting:
 
 Right now testing is manual. Before opening a pull request:
 
-- Run `python main.py` and try your feature.
+- Run `python -m pynventory.main` from the repository root and try your feature.
 - Try edge cases: empty input, wrong input, fast typing, whatever you can think of.
 - Make sure existing commands still work.
 
@@ -367,13 +367,14 @@ Automated tests may be added later. When they are, they must pass before merging
 
 The project uses SQLite for now.
 
-- The database file is `products.db`.
-- `products.db` is local development data and should not be committed.
-- If `products.db` appears as modified in Git after running the app, do not include it in your pull request.
-- To create a fresh database, run:
+- The database file is `data/products.db`.
+- `data/products.db` is local development data and should not be committed.
+- The `data/` folder is kept in Git with `data/.gitkeep`.
+- If `data/products.db` appears as modified in Git after running the app, do not include it in your pull request.
+- To create a fresh database, run the app from the repository root:
 
 ```bash
-python database.py
+python -m pynventory.main
 ```
 
-If you need to start over, delete your local `products.db` file and run the command again.
+If you need to start over, delete your local `data/products.db` file and run the command again.

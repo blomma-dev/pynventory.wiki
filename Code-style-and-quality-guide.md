@@ -110,7 +110,7 @@ Before opening a pull request, check:
 - the changed behavior was tested manually
 - Ruff has been run
 - debug prints are removed
-- `products.db` is not included
+- `data/products.db` is not included
 - the pull request description explains what changed
 
 Good code is not just code that works. It is code the team can understand, review, and safely build on.

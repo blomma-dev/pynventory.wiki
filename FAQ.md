@@ -92,11 +92,13 @@ If you notice something else that should be fixed, open a separate issue or pull
 
 This makes review easier and keeps the project history clear.
 
-## Should I include products.db in my pull request?
+## Should I include data/products.db in my pull request?
 
 No.
 
-`products.db` is local development data and should not be part of normal pull requests.
+`data/products.db` is local development data and should not be part of normal pull requests.
+
+The `data/` folder is tracked with `data/.gitkeep`, but database files are local development data.
 
 If it appears in `git status`, do not stage or commit it.
 

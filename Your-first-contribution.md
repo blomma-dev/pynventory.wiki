@@ -9,7 +9,7 @@ Make sure you have:
 - read the [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
 - read the [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
 - set up the project locally
-- checked that the app runs with `python main.py`
+- checked that the app runs with `python -m pynventory.main` from the repository root
 
 If something does not work, ask for help before spending too much time stuck.
 
@@ -67,13 +67,13 @@ Before opening a pull request, test your change manually.
 
 At minimum:
 
-- run the app with `python main.py`
+- run the app with `python -m pynventory.main` from the repository root
 - try the command or behavior you changed
 - try at least one invalid input if your change affects user input
 - confirm the app does not crash
 - check `git status` before committing
 
-If `products.db` appears as modified, do not include it in your pull request.
+If `data/products.db` appears as modified, do not include it in your pull request.
 
 ## Open a pull request
 

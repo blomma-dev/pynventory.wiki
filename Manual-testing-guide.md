@@ -13,8 +13,10 @@ git branch
 Run the app:
 
 ```bash
-python main.py
+python -m pynventory.main
 ```
+
+Run this command from the repository root.
 
 ## Basic smoke test
 
@@ -96,7 +98,7 @@ Only files related to your change should appear.
 
 Do not include local development files such as:
 
-- `products.db`
+- `data/products.db`
 - `__pycache__`
 - `.ruff_cache`
 - `.venv`

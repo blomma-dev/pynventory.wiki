@@ -35,6 +35,16 @@ git clone https://github.com/blomma-dev/pynventory.git
 cd pynventory
 ```
 
+Run the commands in this guide from the repository root.
+
+The current project structure is:
+
+- `pynventory/` - Python package containing the app code
+- `data/` - local runtime data folder, with `data/.gitkeep` tracked
+- `tests/` - test package/folder
+- `.github/` - GitHub issue templates, pull request template, and workflows
+- `README.md`, `TODO.md`, `requirements.txt`, `ruff.toml`, and `.gitignore` - project files
+
 ## Create a virtual environment
 
 Create a virtual environment:
@@ -92,7 +102,7 @@ The project currently uses Ruff for formatting and linting.
 Start the app:
 
 ```bash
-python main.py
+python -m pynventory.main
 ```
 
 You should see the terminal app start and accept commands.
@@ -129,20 +139,22 @@ The app uses SQLite.
 The local database file is:
 
 ```text
-products.db
+data/products.db
 ```
 
 This file contains local development data. It should not be included in pull requests.
 
-If `products.db` appears in `git status`, do not commit it.
+The `data/` folder is kept in Git with `data/.gitkeep`, but database files inside `data/` are local development data.
 
-To create a fresh database, run:
+If `data/products.db` appears in `git status`, do not commit it.
+
+To create a fresh database, run the app from the repository root:
 
 ```bash
-python database.py
+python -m pynventory.main
 ```
 
-If you need to reset local development data, delete `products.db` and run `python database.py` again.
+If you need to reset local development data, delete `data/products.db` and run `python -m pynventory.main` again.
 
 ## Common setup problems
 
@@ -173,6 +185,6 @@ Check that:
 - you are in the project folder
 - the virtual environment is active
 - requirements are installed
-- you are running `python main.py`
+- you are running `python -m pynventory.main` from the repository root
 
 If it still does not work, copy the error message and ask for help.
