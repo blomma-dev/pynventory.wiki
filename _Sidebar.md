@@ -5,7 +5,7 @@
 - [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
 - [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
 - [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
-- [CONTRIBUTING](https://github.com/blomma-dev/pynventory/wiki/CONTRIBUTING)
+- [Contributing](https://github.com/blomma-dev/pynventory/wiki/Contributing)
 
 ## Contributing
 - [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
