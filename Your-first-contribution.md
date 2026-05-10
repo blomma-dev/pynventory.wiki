@@ -8,7 +8,7 @@ Make sure you have:
 
 - read the [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
 - read the [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
-- set up the project locally
+- [set up the project locally](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
 - checked that the app runs with `python -m pynventory.main` from the repository root
 
 If something does not work, ask for help before spending too much time stuck.
@@ -73,7 +73,7 @@ At minimum:
 - confirm the app does not crash
 - check `git status` before committing
 
-If `data/products.db` appears as modified, do not include it in your pull request.
+If `data/products.db` appears as modified, do not include it in your pull request. See [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting#dataproductsdb-appears-as-modified) for help.
 
 ## Open a pull request
 
@@ -106,19 +106,7 @@ This is normal. Review comments are about improving the work, not criticizing th
 
 ## After your pull request is merged
 
-After your pull request is merged:
-
-1. Switch back to `master`.
-2. Pull the latest changes.
-3. Delete your old branch if it is no longer needed.
-4. Pick a new issue if you want to continue.
-
-Useful commands:
-
-```bash
-git checkout master
-git pull origin master
-```
+See the [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ#what-should-i-do-after-my-pull-request-is-merged) for the post-merge cleanup steps.
 
 ## Remember
 

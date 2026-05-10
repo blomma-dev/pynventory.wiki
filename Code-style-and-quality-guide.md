@@ -54,6 +54,8 @@ ruff format .
 
 Only format files related to your change.
 
+For editor setup and full Ruff configuration, see the [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook#5-code-quality).
+
 ## Remove debug prints
 
 Temporary print statements are useful while developing, but remove them before opening a pull request.
@@ -114,3 +116,5 @@ Before opening a pull request, check:
 - the pull request description explains what changed
 
 Good code is not just code that works. It is code the team can understand, review, and safely build on.
+
+See also: [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook), [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting)

@@ -32,13 +32,7 @@ If you want to work on multiple things, use separate branches and separate pull 
 
 Ask for help.
 
-When asking, include:
-
-- what you were trying to do
-- what command you ran
-- what happened
-- what you expected to happen
-- any error message you saw
+When asking, see the [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting#i-am-stuck) page for what to include in your question.
 
 Being stuck is normal. Clear questions help others help you faster.
 
@@ -76,6 +70,8 @@ git checkout master
 git pull origin master
 ```
 
+See the [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution) page for a full walkthrough of the contribution process.
+
 ## Should I delete my branch after merge?
 
 Usually, yes.
@@ -98,9 +94,7 @@ No.
 
 `data/products.db` is local development data and should not be part of normal pull requests.
 
-The `data/` folder is tracked with `data/.gitkeep`, but database files are local development data.
-
-If it appears in `git status`, do not stage or commit it.
+If it appears in `git status`, do not stage or commit it. See [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting#dataproductsdb-appears-as-modified) for help.
 
 ## Do I need automated tests?
 
@@ -119,3 +113,5 @@ Use:
 - Discord for quick discussion and coordination
 
 If a decision affects the project long term, it should be documented in GitHub or the wiki.
+
+See also: [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines), [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting)

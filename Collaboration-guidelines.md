@@ -8,6 +8,8 @@ This page defines how we work together on Pynventory.
 
 Keep the project board updated so it matches the status of your work.
 
+See also: [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook), [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ), [CONTRIBUTING](https://github.com/blomma-dev/pynventory/wiki/CONTRIBUTING)
+
 ## 1. Branch-based development
 
 All work happens on branches. Never code or commit directly to `master`.
@@ -125,3 +127,5 @@ Code reviews are about the code, not the person.
 - Accept feedback graciously.
 
 We are all here to learn and build something useful.
+
+See also: [Code style and quality guide](https://github.com/blomma-dev/pynventory/wiki/Code-style-and-quality-guide), [Release guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)

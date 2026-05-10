@@ -2,6 +2,8 @@ This page collects common problems and possible fixes.
 
 If something is still unclear after reading this page, ask for help on GitHub or Discord.
 
+See also: [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ), [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
+
 ## Python command not found
 
 Try:

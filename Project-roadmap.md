@@ -2,6 +2,8 @@ This page describes the current direction of Pynventory.
 
 The project is intentionally simple right now. The goal is to improve the terminal-based inventory app first, then move toward larger architecture changes later.
 
+See also: [Architecture overview](https://github.com/blomma-dev/pynventory/wiki/Architecture-overview), [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines#6-before-you-start-coding)
+
 ## Current phase
 
 The current focus is improving the CLI inventory app.
@@ -17,7 +19,7 @@ Current priorities:
 - add simple automated tests
 - keep the contribution process beginner-friendly
 
-## Phase 1: Make the CLI inventory useful
+## Phase 1: Make the CLI inventory useful *(in progress)*
 
 These are the next core features that make the inventory more practical.
 
@@ -84,3 +86,5 @@ To suggest a roadmap change:
 5. Link the issue to the project board.
 
 Roadmap changes should be discussed before implementation starts.
+
+To suggest a roadmap change, see the [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines#6-before-you-start-coding).

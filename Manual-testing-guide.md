@@ -103,6 +103,8 @@ Do not include local development files such as:
 - `.ruff_cache`
 - `.venv`
 
+If `data/products.db` appears in your status, see the [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting#dataproductsdb-appears-as-modified) page.
+
 ## What to write in the pull request
 
 In the pull request template, describe what you tested.
@@ -120,3 +122,5 @@ Be honest. If you did not test something, say so.
 Manual testing is useful for small changes, documentation changes, and early project work.
 
 As the project grows, automated tests should be added for behavior that is important or easy to break.
+
+See also: [Automated testing](https://github.com/blomma-dev/pynventory/wiki/Automated-testing), [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)

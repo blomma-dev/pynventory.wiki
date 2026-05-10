@@ -134,19 +134,11 @@ Only format files that are part of your change.
 
 ## Database file
 
-The app uses SQLite.
+The app uses SQLite. The local database file is `data/products.db`.
 
-The local database file is:
+This file contains local development data. It must not be included in pull requests.
 
-```text
-data/products.db
-```
-
-This file contains local development data. It should not be included in pull requests.
-
-The `data/` folder is kept in Git with `data/.gitkeep`, but database files inside `data/` are local development data.
-
-If `data/products.db` appears in `git status`, do not commit it.
+If `data/products.db` appears in `git status`, do not commit it. See [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting#dataproductsdb-appears-as-modified) for more detail.
 
 To create a fresh database, run the app from the repository root:
 
@@ -154,29 +146,17 @@ To create a fresh database, run the app from the repository root:
 python -m pynventory.main
 ```
 
-If you need to reset local development data, delete `data/products.db` and run `python -m pynventory.main` again.
+If you need to reset local development data, delete `data/products.db` and run the command again.
 
 ## Common setup problems
+
+See the [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting) page for common problems and fixes.
 
 ### Python command not found
 
 Try `python3` instead of `python`.
 
 You may also need to install Python or add it to your system path.
-
-### Virtual environment will not activate
-
-On Windows PowerShell, script execution settings may block activation.
-
-See the activation command above. Ask for help if it still does not work. Do not spend too long stuck on environment setup.
-
-### Ruff command not found
-
-Make sure your virtual environment is active, then run:
-
-```bash
-pip install -r requirements.txt
-```
 
 ### The app does not start
 

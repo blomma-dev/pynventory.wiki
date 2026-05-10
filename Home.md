@@ -4,7 +4,7 @@ Use this wiki to get the app running, make safe contributions, and follow the pr
 
 ## Start here
 
-New contributors should start with these pages. 
+New contributors should start with these pages.
 This path takes you from setup to a small tested pull request.
 
 Most work should start from a GitHub issue, happen on a branch, and be merged through a pull request.
@@ -14,6 +14,7 @@ Most work should start from a GitHub issue, happen on a branch, and be merged th
 4. [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
 5. [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
 
+For a full overview of all contribution pages, see [CONTRIBUTING](https://github.com/blomma-dev/pynventory/wiki/CONTRIBUTING).
 
 Useful pages to read when starting work here:
 - [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
@@ -30,11 +31,8 @@ For more detail, see the [Project roadmap](https://github.com/blomma-dev/pynvent
 
 ## Project management
 
-Use GitHub Issues to report bugs, suggest features, ask tracked questions, and discuss planned work. Before starting work, check whether an issue already exists. 
+Use GitHub Issues to report bugs, suggest features, ask tracked questions, and discuss planned work. Before starting work, check whether an issue already exists.
 
 [Issues](https://github.com/blomma-dev/pynventory/issues) · [Labels](https://github.com/blomma-dev/pynventory/labels) · [Project board](https://github.com/users/blomma-dev/projects/2)
 
 If a decision affects future contributors, document it in the wiki or link to the GitHub issue where the decision was made.
-
-
-

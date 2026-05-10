@@ -1,5 +1,3 @@
-# Release process
-
 This document explains how releases are created in this repository, when a new release should be made, and who is allowed to create them.
 
 The release process in this project is intentionally simple:
