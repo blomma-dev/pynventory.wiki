@@ -14,7 +14,7 @@ Most work should start from a GitHub issue, happen on a branch, and be merged th
 4. [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
 5. [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
 
-For a full overview of all contribution pages, see [CONTRIBUTING](https://github.com/blomma-dev/pynventory/wiki/CONTRIBUTING).
+For a full overview of all contribution pages, see [Contributing](https://github.com/blomma-dev/pynventory/wiki/Contributing).
 
 Useful pages to read when starting work here:
 - [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)

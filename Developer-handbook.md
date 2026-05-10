@@ -1,4 +1,4 @@
-This page explains the day-to-day workflow for contributing to Pynventory.
+This page explains the day-to-day workflow for Contributing to Pynventory.
 
 Before using this handbook, make sure you can run the project locally:
 

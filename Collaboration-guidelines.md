@@ -8,7 +8,7 @@ This page defines how we work together on Pynventory.
 
 Keep the project board updated so it matches the status of your work.
 
-See also: [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook), [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ), [CONTRIBUTING](https://github.com/blomma-dev/pynventory/wiki/CONTRIBUTING)
+See also: [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook), [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ), [Contributing](https://github.com/blomma-dev/pynventory/wiki/Contributing)
 
 ## 1. Branch-based development
 
