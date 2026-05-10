@@ -13,7 +13,6 @@ pynventory/
 ├── tests/               # test package (expanding)
 ├── .github/             # issue templates, PR template, workflows
 ├── README.md
-├── TODO.md
 ├── requirements.txt     # Python dependencies
 ├── ruff.toml            # Ruff formatter/linter configuration
 └── .gitignore

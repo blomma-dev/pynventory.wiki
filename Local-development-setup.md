@@ -43,7 +43,7 @@ The current project structure is:
 - `data/` - local runtime data folder, with `data/.gitkeep` tracked
 - `tests/` - test package/folder
 - `.github/` - GitHub issue templates, pull request template, and workflows
-- `README.md`, `TODO.md`, `requirements.txt`, `ruff.toml`, and `.gitignore` - project files
+- `README.md`, `requirements.txt`, `ruff.toml`, and `.gitignore` - project files
 
 ## Create a virtual environment
 
