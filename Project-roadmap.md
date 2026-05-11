@@ -23,7 +23,7 @@ Current priorities:
 
 These are the next core features that make the inventory more practical.
 
-- [ ] **Stock quantity tracking** - add quantity to products so inventory levels can be tracked.
+- [x] **Stock quantity tracking** - add quantity to products so inventory levels can be tracked.
 - [ ] **Sell products** - reduce stock when products are sold.
 - [ ] **Search** - find products by name or brand using partial, case-insensitive matches.
 - [ ] **Validate sell price** - warn or block if sell price is lower than buy price.
