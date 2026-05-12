@@ -9,7 +9,7 @@ pynventory/
 │   └── main.py          # entry point: terminal CLI loop
 ├── data/                # local runtime data (gitignored except .gitkeep)
 │   ├── .gitkeep
-│   └── products.db      # local SQLite database (not committed)
+│   └── products.db      # data/products.db, local SQLite database (not committed)
 ├── tests/               # test package (expanding)
 ├── .github/             # issue templates, PR template, workflows
 ├── README.md
@@ -20,7 +20,7 @@ pynventory/
 
 ## Key modules
 
-- **main.py** - starts the terminal app, reads user commands, dispatches to the appropriate handler.
+- **pynventory/main.py** - starts the terminal app, reads user commands, dispatches to the appropriate handler.
 - **SQLite database** - stores inventory data in `data/products.db`. Created automatically on first run.
 
 ## Design notes

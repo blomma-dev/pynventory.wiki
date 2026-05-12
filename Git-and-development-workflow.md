@@ -151,9 +151,9 @@ git pull origin master
 
 ---
 
-## Git scenarios
+## Common and advanced Git help
 
-These are common situations you may encounter while working on this project.
+These are common situations you may encounter while working on this project. Beginners only need the basic branch, commit, push, and pull request flow at first.
 
 ### Keeping your branch up to date with master
 

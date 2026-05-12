@@ -4,6 +4,8 @@ Use this wiki to get the app running, make safe contributions, and follow the pr
 
 ## Start here
 
+New here? Start with [Getting started](Getting-started), run the app once, then read the [Git & development workflow](Git-and-development-workflow) before choosing an issue.
+
 New contributors should start with these pages. This path takes you from setup to a small tested pull request.
 
 Most work should start from a GitHub issue, happen on a branch, and be merged through a pull request.

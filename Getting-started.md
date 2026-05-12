@@ -18,6 +18,8 @@ python --version
 git --version
 ```
 
+You should see installed version numbers for Python and Git.
+
 If `python` does not work, try:
 
 ```bash
@@ -87,7 +89,7 @@ When active, your terminal usually shows `(.venv)` near the prompt.
 pip install -r requirements.txt
 ```
 
-This installs Ruff for formatting and linting.
+This installs Ruff for formatting and linting. The command should finish without errors.
 
 ## Run the app
 
@@ -95,7 +97,7 @@ This installs Ruff for formatting and linting.
 python -m pynventory.main
 ```
 
-You should see the terminal app start. Useful commands inside the app:
+You should see the terminal app start and accept commands like `help`. Useful commands inside the app:
 
 - `help` - show available commands
 - `add` - add a product
@@ -112,6 +114,8 @@ Before opening a pull request:
 ruff check .
 ruff format .
 ```
+
+If `ruff check .` prints no issues or says all checks passed, the check is okay.
 
 Only format files that are part of your change.
 
@@ -179,7 +183,13 @@ At minimum:
 - confirm the app does not crash
 - check `git status` before committing
 
+After `git status`, only files related to your change should appear.
+
 If `data/products.db` appears as modified, do not include it in your pull request. See [Troubleshooting](Troubleshooting#dataproductsdb-appears-as-modified) for help.
+
+### Need help?
+
+If setup or testing fails, include the command you ran, the full error message, and what you expected to happen when asking for help. See [Troubleshooting](Troubleshooting) for common setup problems.
 
 ### Open a pull request
 
