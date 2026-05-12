@@ -1,6 +1,6 @@
 Welcome to the Pynventory wiki.
 
-Use this wiki to get the app running, make safe contributions, and follow the project's current direction.
+Use this wiki to get the app running, make safe contributions, and follow the project's current direction. This page is the main index for the wiki.
 
 ## Start here
 
@@ -16,7 +16,7 @@ Most work should start from a GitHub issue, happen on a branch, and be merged th
 
 For a full walkthrough of your first contribution, see the [Getting started](Getting-started) page.
 
-## Useful pages
+## Reference pages
 
 - [Troubleshooting](Troubleshooting) - fixes for common problems.
 - [Architecture & roadmap](Architecture-and-roadmap) - project structure and future plans.
