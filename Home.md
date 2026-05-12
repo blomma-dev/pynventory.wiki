@@ -4,26 +4,31 @@ Use this wiki to get the app running, make safe contributions, and follow the pr
 
 ## Start here
 
-New here? Start with [Getting started](Getting-started), run the app once, then read the [Git & development workflow](Git-and-development-workflow) before choosing an issue.
+New here? Follow the path below from setup to your first merged pull request.
 
-New contributors should start with these pages. This path takes you from setup to a small tested pull request.
+## Contributor path
 
-Most work should start from a GitHub issue, happen on a branch, and be merged through a pull request.
+```
+Issue → Branch → Code → Test → PR → Review → Merge
+```
 
-1. [Getting started](Getting-started) - install Python, create a venv, run the app.
-2. [Git & development workflow](Git-and-development-workflow) - how we work together: branching, PRs, code review.
-3. [Code style guide](Code-style-guide) - naming, Ruff, what good code looks like here.
-4. [Testing guide](Testing-guide) - how to test your change before opening a PR.
-5. [FAQ](FAQ) - quick answers to common questions.
-
-For a full walkthrough of your first contribution, see the [Getting started](Getting-started) page.
+| Step | Page |
+|---|---|
+| Setup | [Getting started](Getting-started) - install Python, create a venv, run the app |
+| Your first change | [Your first contribution](Your-first-contribution) - pick an issue, branch, change, test, open a PR |
+| How we work | [Contributor workflow](Contributor-workflow) - branching rules, PR process, communication |
+| Git commands | [Git commands](Git-commands) - clone, commit, merge, conflicts, undo, and more |
+| Code review | [Code review](Code-review) - how to review a PR and what reviewers look for |
+| Code style | [Code style guide](Code-style-guide) - naming, Ruff, what good code looks like here |
+| Testing | [Testing guide](Testing-guide) - how to test your change before opening a PR |
 
 ## Reference pages
 
-- [Troubleshooting](Troubleshooting) - fixes for common problems.
-- [Architecture & roadmap](Architecture-and-roadmap) - project structure and future plans.
-- [Release guide](Release-guide) - how and when versions are tagged.
-- [Useful links](Useful-links) - external resources for Python, Git, SQLite, and code quality.
+- [Troubleshooting](Troubleshooting) - fixes for common problems
+- [FAQ](FAQ) - quick answers to common questions
+- [Architecture & roadmap](Architecture-and-roadmap) - project structure and future plans
+- [Release guide](Release-guide) - how and when versions are tagged
+- [Useful links](Useful-links) - external resources for Python, Git, SQLite, and code quality
 
 ## Current project phase
 

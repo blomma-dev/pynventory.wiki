@@ -117,7 +117,7 @@ Replace `12` with the correct issue number.
 
 If your branch is behind `master`, first make sure your work is committed. Then ask for help if you are not comfortable updating your branch yet.
 
-Keeping branches up to date is normal, but it is better to ask than accidentally lose work. See the [Git & development workflow](Git-and-development-workflow#keeping-your-branch-up-to-date-with-master) page for how to update your branch.
+Keeping branches up to date is normal, but it is better to ask than accidentally lose work. See the [Git commands](Git-commands#keeping-your-branch-up-to-date-with-master) page for how to update your branch.
 
 ## I am stuck
 

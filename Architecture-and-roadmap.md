@@ -109,4 +109,4 @@ To suggest a roadmap change:
 4. Add the right label.
 5. Link the issue to the project board.
 
-Roadmap changes should be discussed before implementation starts. See the [Git & development workflow](Git-and-development-workflow#before-you-start-coding) page for how to propose work.
+Roadmap changes should be discussed before implementation starts. See the [Contributor workflow](Contributor-workflow#before-you-start-coding) page for how to propose work.

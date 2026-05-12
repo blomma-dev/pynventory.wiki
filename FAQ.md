@@ -6,7 +6,7 @@ Ask for help. When asking, see the [Troubleshooting](Troubleshooting#i-am-stuck)
 
 ## Who reviews pull requests?
 
-Another contributor should review your pull request before it is merged. Reviews help catch bugs, improve readability, and share knowledge across the team. See the [Git & development workflow](Git-and-development-workflow#code-review) page for details.
+Another contributor should review your pull request before it is merged. Reviews help catch bugs, improve readability, and share knowledge across the team. See the [Code review](Code-review) page for details.
 
 ## When can I merge?
 
