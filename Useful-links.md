@@ -38,5 +38,5 @@ A small collection of beginner-friendly resources for contributors.
 ## Pynventory resources
 
 - [Pynventory wiki home](https://github.com/blomma-dev/pynventory/wiki)
-- [Contributing](https://github.com/blomma-dev/pynventory/wiki/Contributing)
-- [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
+- [Getting started](https://github.com/blomma-dev/pynventory/wiki/Getting-started)
+- [Git & development workflow](https://github.com/blomma-dev/pynventory/wiki/Git-and-development-workflow)

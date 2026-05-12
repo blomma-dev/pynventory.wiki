@@ -1,8 +1,4 @@
-This page collects common problems and possible fixes.
-
-If something is still unclear after reading this page, ask for help on GitHub or Discord.
-
-See also: [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ), [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
+This page collects common problems and fixes. If something is still unclear, ask for help on GitHub or Discord.
 
 ## Python command not found
 
@@ -44,9 +40,7 @@ If PowerShell blocks activation, your execution policy may need to be changed. A
 
 ## Ruff command not found
 
-Make sure your virtual environment is active.
-
-Then install requirements:
+Make sure your virtual environment is active. Then install requirements:
 
 ```bash
 pip install -r requirements.txt
@@ -71,13 +65,9 @@ If the app prints an error, copy the full error message when asking for help.
 
 ## data/products.db appears as modified
 
-The app uses a local SQLite database file named `data/products.db`.
+The app uses a local SQLite database file named `data/products.db`. Running the app may change this file.
 
-Running the app may change this file.
-
-The `data/` folder is tracked with `data/.gitkeep`, but `data/products.db` is local development data.
-
-Do not include `data/products.db` in your pull request.
+The `data/` folder is tracked with `data/.gitkeep`, but `data/products.db` is local development data. Do not include it in your pull request.
 
 Before committing, check:
 
@@ -105,9 +95,7 @@ Check your current branch:
 git branch
 ```
 
-The current branch has a `*` next to it.
-
-To switch branches:
+The current branch has a `*` next to it. To switch branches:
 
 ```bash
 git checkout branch-name
@@ -117,9 +105,7 @@ If you have uncommitted work, Git may stop you from switching branches. Ask for 
 
 ## Pull request has no linked issue
 
-Pull requests should link to an issue.
-
-In the pull request description, include:
+Pull requests should link to an issue. In the pull request description, include:
 
 ```text
 Closes #12
@@ -129,17 +115,13 @@ Replace `12` with the correct issue number.
 
 ## My branch is behind master
 
-If your branch is behind `master`, first make sure your work is committed.
+If your branch is behind `master`, first make sure your work is committed. Then ask for help if you are not comfortable updating your branch yet.
 
-Then ask for help if you are not comfortable updating your branch yet.
-
-Keeping branches up to date is normal, but it is better to ask than accidentally lose work.
+Keeping branches up to date is normal, but it is better to ask than accidentally lose work. See the [Git & development workflow](Git-and-development-workflow#keeping-your-branch-up-to-date-with-master) page for how to update your branch.
 
 ## I am stuck
 
-Being stuck is part of learning.
-
-When asking for help, include:
+Being stuck is part of learning. When asking for help, include:
 
 - what you were trying to do
 - what command you ran
@@ -148,3 +130,33 @@ When asking for help, include:
 - any error message you saw
 
 Clear questions are easier to answer.
+
+## Can I work without an issue?
+
+Usually, no. Create or find a GitHub issue before starting work. This keeps the project organized and gives others a chance to comment.
+
+Small typo fixes may seem simple, but creating an issue is still preferred for transparency.
+
+## Can I create my own issue?
+
+Yes. If you find a bug, have an idea, or notice documentation that could be improved, create an issue. Use the correct template, describe the problem clearly, add the right label, and link the issue to the project board.
+
+## Can I work on more than one issue?
+
+It is better to finish one issue before starting another. Small focused work is easier to review and merge. If you want to work on multiple things, use separate branches and separate pull requests.
+
+## Should I include data/products.db in my pull request?
+
+No. `data/products.db` is local development data and should not be part of normal pull requests. If it appears in `git status`, do not stage or commit it.
+
+## Do I need automated tests?
+
+For now, manual testing is acceptable for many small changes. As the project grows, automated tests should be added for important behavior. If you add or change behavior that is easy to test, adding a simple test is encouraged.
+
+## Where should project discussions happen?
+
+- GitHub Issues for bugs, tasks, and feature ideas
+- Pull request comments for code review
+- Discord for quick discussion and coordination
+
+If a decision affects the project long term, it should be documented in GitHub or the wiki.

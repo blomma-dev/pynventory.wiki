@@ -1,25 +1,16 @@
 ## Start here
 - [Home](https://github.com/blomma-dev/pynventory/wiki)
-- [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
-- [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
-- [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
-- [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
+- [Getting started](https://github.com/blomma-dev/pynventory/wiki/Getting-started)
+- [Git & development workflow](https://github.com/blomma-dev/pynventory/wiki/Git-and-development-workflow)
+- [Code style guide](https://github.com/blomma-dev/pynventory/wiki/Code-style-guide)
+- [Testing guide](https://github.com/blomma-dev/pynventory/wiki/Testing-guide)
 - [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
-- [Contributing](https://github.com/blomma-dev/pynventory/wiki/Contributing)
 
 ## Contributing
-- [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
-- [Git workflow tutorial](https://github.com/blomma-dev/pynventory/wiki/Git-workflow-tutorial)
-- [Code style and quality guide](https://github.com/blomma-dev/pynventory/wiki/Code-style-and-quality-guide)
-- [Release guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
-
-## Project
-- [Project roadmap](https://github.com/blomma-dev/pynventory/wiki/Project-roadmap)
-- [Architecture overview](https://github.com/blomma-dev/pynventory/wiki/Architecture-overview)
-- [Automated testing](https://github.com/blomma-dev/pynventory/wiki/Automated-testing)
 - [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting)
+- [Architecture & roadmap](https://github.com/blomma-dev/pynventory/wiki/Architecture-and-roadmap)
+- [Release guide](https://github.com/blomma-dev/pynventory/wiki/Release-guide)
 - [Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links)
-- [Changelog](https://github.com/blomma-dev/pynventory/wiki/Changelog)
 
 ## GitHub
 - [Repository](https://github.com/blomma-dev/pynventory)

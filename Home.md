@@ -4,30 +4,30 @@ Use this wiki to get the app running, make safe contributions, and follow the pr
 
 ## Start here
 
-New contributors should start with these pages.
-This path takes you from setup to a small tested pull request.
+New contributors should start with these pages. This path takes you from setup to a small tested pull request.
 
 Most work should start from a GitHub issue, happen on a branch, and be merged through a pull request.
-1. [Local development setup](https://github.com/blomma-dev/pynventory/wiki/Local-development-setup)
-2. [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines)
-3. [Your first contribution](https://github.com/blomma-dev/pynventory/wiki/Your-first-contribution)
-4. [Manual testing guide](https://github.com/blomma-dev/pynventory/wiki/Manual-testing-guide)
-5. [FAQ](https://github.com/blomma-dev/pynventory/wiki/FAQ)
 
-For a full overview of all contribution pages, see [Contributing](https://github.com/blomma-dev/pynventory/wiki/Contributing).
+1. [Getting started](Getting-started) - install Python, create a venv, run the app.
+2. [Git & development workflow](Git-and-development-workflow) - how we work together: branching, PRs, code review.
+3. [Code style guide](Code-style-guide) - naming, Ruff, what good code looks like here.
+4. [Testing guide](Testing-guide) - how to test your change before opening a PR.
+5. [FAQ](FAQ) - quick answers to common questions.
 
-Useful pages to read when starting work here:
-- [Developer handbook](https://github.com/blomma-dev/pynventory/wiki/Developer-handbook)
-- [Code style and quality guide](https://github.com/blomma-dev/pynventory/wiki/Code-style-and-quality-guide)
-- [Release guidelines](https://github.com/blomma-dev/pynventory/wiki/Release-guidelines)
-- [Useful links](https://github.com/blomma-dev/pynventory/wiki/Useful-links)
-- [Troubleshooting](https://github.com/blomma-dev/pynventory/wiki/Troubleshooting)
+For a full walkthrough of your first contribution, see the [Getting started](Getting-started) page.
+
+## Useful pages
+
+- [Troubleshooting](Troubleshooting) - fixes for common problems.
+- [Architecture & roadmap](Architecture-and-roadmap) - project structure and future plans.
+- [Release guide](Release-guide) - how and when versions are tagged.
+- [Useful links](Useful-links) - external resources for Python, Git, SQLite, and code quality.
 
 ## Current project phase
 
 Pynventory is currently focused on improving the terminal-based inventory app before moving toward a web interface.
 
-For more detail, see the [Project roadmap](https://github.com/blomma-dev/pynventory/wiki/Project-roadmap).
+For more detail, see the [Architecture & roadmap](Architecture-and-roadmap) page.
 
 ## Project management
 

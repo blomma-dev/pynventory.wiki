@@ -1,14 +1,38 @@
-This page describes the current direction of Pynventory.
+This page describes the structure of the Pynventory codebase and the project's current direction.
 
-The project is intentionally simple right now. The goal is to improve the terminal-based inventory app first, then move toward larger architecture changes later.
+## Project layout
 
-See also: [Architecture overview](https://github.com/blomma-dev/pynventory/wiki/Architecture-overview), [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines#6-before-you-start-coding)
+```
+pynventory/
+├── pynventory/          # Python package containing the app code
+│   ├── __init__.py
+│   └── main.py          # entry point: terminal CLI loop
+├── data/                # local runtime data (gitignored except .gitkeep)
+│   ├── .gitkeep
+│   └── products.db      # local SQLite database (not committed)
+├── tests/               # test package (expanding)
+├── .github/             # issue templates, PR template, workflows
+├── README.md
+├── requirements.txt     # Python dependencies
+├── ruff.toml            # Ruff formatter/linter configuration
+└── .gitignore
+```
+
+## Key modules
+
+- **main.py** - starts the terminal app, reads user commands, dispatches to the appropriate handler.
+- **SQLite database** - stores inventory data in `data/products.db`. Created automatically on first run.
+
+## Design notes
+
+- The app is a single-user terminal program. No authentication, no networking.
+- The database is local SQLite. Multi-user access is out of scope for current phases.
+
+---
 
 ## Current phase
 
-The current focus is improving the CLI inventory app.
-
-Before building a web interface, the project should have a clearer inventory model and a safer contributor workflow.
+The current focus is improving the CLI inventory app. Before building a web interface, the project should have a clearer inventory model and a safer contributor workflow.
 
 Current priorities:
 
@@ -85,6 +109,4 @@ To suggest a roadmap change:
 4. Add the right label.
 5. Link the issue to the project board.
 
-Roadmap changes should be discussed before implementation starts.
-
-To suggest a roadmap change, see the [Collaboration guidelines](https://github.com/blomma-dev/pynventory/wiki/Collaboration-guidelines#6-before-you-start-coding).
+Roadmap changes should be discussed before implementation starts. See the [Git & development workflow](Git-and-development-workflow#before-you-start-coding) page for how to propose work.

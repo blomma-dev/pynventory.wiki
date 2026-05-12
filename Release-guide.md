@@ -1,6 +1,6 @@
 This document explains how releases are created in this repository, when a new release should be made, and who is allowed to create them.
 
-The release process in this project is intentionally simple:
+The release process is intentionally simple:
 
 - all development happens on `master`
 - releases are created from `master`
@@ -9,42 +9,30 @@ The release process in this project is intentionally simple:
 - releases are only made after approval
 - releases are done together as a team
 
----
+## Overview
 
-## 1. Overview
-
-This repository uses a **single-branch workflow**.
-
-There is only one main branch:
-
-- `master`
+This repository uses a **single-branch workflow**. There is only one main branch: `master`.
 
 We do **not** maintain separate long-lived branches such as `develop`, `staging`, or `release`.
 
-A release is made by creating a **tag** on the exact commit in `master` that should represent the released version.
-
-That means:
+A release is made by creating a **tag** on the exact commit in `master` that should represent the released version. That means:
 
 - the released code must already exist in `master`
 - the tag is the thing that marks a version as released
 - the tag must always point to a known-good commit
 
----
-
-## 2. When to make a release
+## When to make a release
 
 A new release should be made when the code in `master` is considered ready for use.
 
-Typical reasons to create a release:
+Typical reasons:
 
 - new features have been completed and tested
 - bug fixes are ready to be published
 - a milestone or planned version has been reached
 - an urgent fix needs to be shipped
 
-A release should **not** be created for every single commit.
-
-Instead, create a release when:
+A release should **not** be created for every single commit. Create a release when:
 
 1. the relevant changes are already merged into `master`
 2. the current state of `master` has been tested
@@ -52,13 +40,9 @@ Instead, create a release when:
 4. the chosen commit is stable enough to become a reference point
 5. approval has been given to proceed with the release
 
-In short: **release only from a commit in `master` that the team has approved and is comfortable supporting and referring back to later**.
+In short: **release only from a commit in `master` that the team has approved and is comfortable supporting**.
 
----
-
-## 3. Who can make releases
-
-Releases are not made by individual developers on their own.
+## Who can make releases
 
 Releases are only created:
 
@@ -72,11 +56,9 @@ That means:
 - no one should publish a release alone without team agreement
 - the release is a shared team responsibility
 
-In practice, one person may execute the git commands, but the release itself is still considered a **team release**, done only after approval.
+In practice, one person may execute the git commands, but the release itself is still considered a **team release**.
 
----
-
-## 4. Rules for releases
+## Rules for releases
 
 Follow these rules every time:
 
@@ -89,9 +71,7 @@ Follow these rules every time:
 
 A tag is meant to be permanent. Once a version has been published, that tag should continue to point to the same commit.
 
----
-
-## 5. Preparing for a release
+## Preparing for a release
 
 Before creating a release tag, make sure your local repository matches the latest remote `master`.
 
@@ -118,11 +98,9 @@ Before tagging, verify:
 - the team has approved the release
 - any version-specific notes are ready
 
----
+## How a release is created
 
-## 6. How a release is created
-
-### Releasing the current `HEAD` of `master`
+### Releasing the current HEAD of master
 
 If the latest commit on `master` is the release commit:
 
@@ -135,9 +113,9 @@ git push origin v1.2.0
 
 This creates an **annotated tag** named `v1.2.0` on the current commit and pushes it to the remote.
 
-### Releasing a specific earlier commit from `master`
+### Releasing a specific earlier commit from master
 
-Sometimes the correct release point is not the latest commit, but an earlier commit that already exists in `master`.
+Sometimes the correct release point is not the latest commit, but an earlier one.
 
 First find the commit hash:
 
@@ -159,21 +137,15 @@ git tag -a v1.2.0 a1b2c3d -m "Release v1.2.0"
 git push origin v1.2.0
 ```
 
-This is the key part of the process: **the release is defined by the tag, and the tag points to one specific commit**.
+**The release is defined by the tag, and the tag points to one specific commit.**
 
----
+## Version tags
 
-## 7. Version tags
-
-Use clear and consistent version names.
-
-Recommended format:
+Use clear and consistent version names. Recommended format:
 
 - `v1.0.0`
 - `v1.1.0`
 - `v1.1.1`
-
-This makes it easy to see the release history and compare versions.
 
 General guidance:
 
@@ -183,13 +155,9 @@ General guidance:
 
 Whatever versioning style the project uses, it should be applied consistently.
 
----
+## Optional GitHub release entry
 
-## 8. Optional GitHub release entry
-
-After pushing the tag, you may also create a GitHub Release based on that tag.
-
-A GitHub Release is useful for:
+After pushing the tag, you may also create a GitHub Release based on that tag. A GitHub Release is useful for:
 
 - writing release notes
 - summarizing what changed
@@ -197,9 +165,7 @@ A GitHub Release is useful for:
 
 If used, make sure the GitHub Release points to the same tag that was pushed.
 
----
-
-## 9. Quick reference
+## Quick reference
 
 ```bash
 # Update local master
@@ -219,9 +185,7 @@ git tag -a v1.2.0 <commit-hash> -m "Release v1.2.0"
 git push origin v1.2.0
 ```
 
----
-
-## 10. Release checklist
+## Release checklist
 
 Before release:
 
@@ -246,18 +210,18 @@ After release:
 - [ ] Release notes have been added if needed
 - [ ] The release has been announced or documented if needed
 
----
+## Important note
 
-## 11. Important note
+Because this repository uses only `master`, release discipline matters. Do not treat every commit in `master` as automatically released.
 
-Because this repository uses only `master`, release discipline matters.
-
-Do not treat every commit in `master` as automatically released.
-
-A commit becomes an official release only when it is tagged.
-
-That gives us a simple and reliable rule:
+A commit becomes an official release only when it is tagged. That gives us a simple and reliable rule:
 
 > `master` contains the ongoing mainline work, and tags mark the exact commits that are official releases.
 
-At the same time, releases are not an individual action. A release is only made after approval and as a coordinated team activity.
+Releases are not an individual action. A release is only made after approval and as a coordinated team activity.
+
+## Changelog
+
+This page tracks changes between releases of Pynventory.
+
+No formal releases have been tagged yet. This section will be updated as versions are published.
