@@ -52,6 +52,20 @@ Try again:
 ruff check .
 ```
 
+## Pytest command not found
+
+Make sure your virtual environment is active. Then install the project requirements:
+
+```bash
+pip install -r requirements.txt
+```
+
+Try again:
+
+```bash
+pytest
+```
+
 ## App does not start
 
 Check that:
@@ -151,7 +165,7 @@ No. `data/products.db` is local development data and should not be part of norma
 
 ## Do I need automated tests?
 
-For now, manual testing is acceptable for many small changes. As the project grows, automated tests should be added for important behavior. If you add or change behavior that is easy to test, adding a simple test is encouraged.
+Yes. Run `pytest` before opening a pull request. Manual testing is still needed for interactive behavior or other areas that the automated suite does not cover yet.
 
 ## Where should project discussions happen?
 

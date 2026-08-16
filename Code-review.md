@@ -33,7 +33,12 @@ Once you have the branch checked out:
 
 1. Run the app: `python -m pynventory.main`
 2. Test the feature or fix described in the PR
-3. Run the linter and tests if applicable
+3. Run the linter and the automated test suite:
+
+   ```bash
+   ruff check .
+   pytest
+   ```
 4. When done, switch back to master: `git checkout master`
 
 ## Using GitHub's review UI

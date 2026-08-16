@@ -14,6 +14,20 @@ Run the app from the repository root:
 python -m pynventory.main
 ```
 
+Install the project requirements before running automated tests:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the automated test suite from the repository root:
+
+```bash
+pytest
+```
+
+Pytest automatically discovers test files in `tests/` whose names start with `test_`.
+
 ## Basic smoke test
 
 Use this checklist for most changes:
@@ -102,24 +116,27 @@ If `data/products.db` appears in your status, see the [Troubleshooting](Troubles
 In the pull request template, describe what you tested. Example:
 
 ```text
-I tested this manually by starting the app, adding a product, listing products, modifying the product, deleting it, and trying invalid input for the changed command.
+I ran pytest and tested the changed behavior manually by starting the app, adding a product, listing products, modifying the product, deleting it, and trying invalid input for the changed command.
 ```
 
 Be honest. If you did not test something, say so.
 
-## When manual testing is enough
-
-Manual testing is useful for small changes, documentation changes, and early project work. As the project grows, automated tests should be added for behavior that is important or easy to break.
-
 ## Automated testing
 
-Automated tests are planned as part of [Phase 2](Architecture-and-roadmap#phase-2-improve-safety-and-contributor-confidence) of the project roadmap. For now, use this manual testing guide before opening pull requests.
+Automated tests should cover behavior that is important or easy to break. The current test suite includes validation tests for non-negative numbers in `tests/test_validators.py`.
 
-Once automated tests are introduced, we will document:
+Run the full suite with:
 
-- how to run the test suite
-- how to write new tests
-- what test framework is used
-- what should and should not be tested
+```bash
+pytest
+```
 
-If you want to help set up automated testing, open a GitHub issue or discuss it on Discord.
+Use manual testing as well when a change affects the interactive CLI, database behavior, or another part of the application that the automated tests do not cover yet.
+
+When adding a test:
+
+- put it in the `tests/` directory
+- name the file `test_<feature>.py`
+- name test functions `test_<behavior>`
+- test both accepted and rejected inputs where validation is involved
+- keep each test focused on one behavior

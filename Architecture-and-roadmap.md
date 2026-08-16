@@ -40,7 +40,7 @@ Current priorities:
 - sell products and reduce stock
 - search products by name or brand
 - improve list output formatting
-- add simple automated tests
+- maintain simple automated tests with pytest
 - keep the contribution process beginner-friendly
 
 ## Phase 1: Make the CLI inventory useful *(in progress)*
@@ -57,7 +57,7 @@ These are the next core features that make the inventory more practical.
 
 These make the project easier to work on without breaking existing behavior.
 
-- [ ] **Simple tests** - add basic automated tests for product creation, validation, and database operations.
+- [x] **Simple tests** - add basic automated tests for validation; continue expanding coverage for product creation and database operations.
 - [ ] **Better error messages** - tell the user clearly what went wrong and how to fix it.
 - [ ] **Cleaner developer experience** - keep files focused and easy to understand as the project grows.
 - [ ] **Database reset guidance** - document how to safely create or reset local development data.

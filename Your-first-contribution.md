@@ -46,10 +46,17 @@ Keep your first contribution small. A good first pull request should:
 
 ## Test your change
 
-Before opening a pull request, test your change manually.
+Before opening a pull request, run the automated tests and test the changed behavior manually.
+
+Run the automated test suite from the repository root:
+
+```bash
+pytest
+```
 
 At minimum:
 
+- run `pytest`
 - run the app with `python -m pynventory.main` from the repository root
 - try the command or behavior you changed
 - try at least one invalid input if your change affects user input

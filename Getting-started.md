@@ -89,7 +89,7 @@ When active, your terminal usually shows `(.venv)` near the prompt.
 pip install -r requirements.txt
 ```
 
-This installs Ruff for formatting and linting. The command should finish without errors.
+This installs Ruff for formatting and linting and pytest for automated tests. The command should finish without errors.
 
 ## Run the app
 
@@ -118,6 +118,16 @@ ruff format .
 If `ruff check .` prints no issues or says all checks passed, the check is okay.
 
 Only format files that are part of your change.
+
+## Run automated tests
+
+From the repository root, run:
+
+```bash
+pytest
+```
+
+Pytest discovers the tests in the `tests/` directory automatically. Run the test suite before opening a pull request.
 
 ## Database note
 
