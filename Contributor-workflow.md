@@ -5,7 +5,7 @@ For Git command reference, see [Git commands](Git-commands).
 ## Before you start
 
 - [Set up the project locally](Getting-started)
-- [Configure your Git identity](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
+- [[Configure your Git identity](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
 
 To configure your Git identity:
 
@@ -14,7 +14,7 @@ git config --global user.name "Your Name"
 git config --global user.email "your-email@example.com"
 ```
 
-Use a private email if you want to keep your address hidden. GitHub provides one: [GitHub private email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github).
+Use a private email if you want to keep your address hidden. GitHub provides one: [[GitHub private email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github).
 
 ---
 
@@ -29,7 +29,7 @@ Recommended flow:
 1. Check if an issue already exists.
 2. If no issue exists, create one.
 3. Add the correct label.
-4. Link the issue to the [project board](https://github.com/users/blomma-dev/projects/2).
+4. Link the issue to the [[project board](https://github.com/users/blomma-dev/projects/2)](https://github.com/users/blomma-dev/projects/2).
 5. Create the branch from the issue's **Development** section.
 6. Work on that branch.
 7. Open a pull request back to `master`.
@@ -54,22 +54,24 @@ Then add the appropriate label and link the issue to the project board.
 
 ### Opening a pull request
 
-Before opening a PR:
-
-- `git status` only shows files that belong to your change
-- `data/products.db` is not included
-- the app starts with `python -m pynventory.main`
-- you manually tested the behavior you changed
-- Ruff has been run
-- the pull request links to the relevant issue
-
 Go to the repository on GitHub. You will see a banner suggesting you open a pull request. Fill in the template and select a reviewer.
 
 ### Addressing review feedback
 
 Make changes on the same branch, commit, and push again. The pull request updates automatically.
 
-### Definition of done
+### Definition of Done
+
+Applies to every issue and PR unless a template says otherwise:
+
+- `pytest` passes, and new or updated tests exist where the change is testable
+- manually tested where automated coverage doesn't apply
+- Ruff has been run (`ruff format .` / `ruff check .`)
+- `git status` only shows files that belong to your change, `data/products.db` is not included
+- the app starts with `python -m pynventory.main`
+- the pull request links to the relevant issue
+
+### Merging and cleanup
 
 Once a pull request is approved, the author merges it and deletes the old branch.
 
@@ -88,7 +90,7 @@ At least one other contributor must review your pull request before it can be me
 
 ## Communication
 
-- Ideas, bugs, and feature requests -> [GitHub Issues](https://github.com/blomma-dev/pynventory/issues)
+- Ideas, bugs, and feature requests -> [[GitHub Issues](https://github.com/blomma-dev/pynventory/issues)](https://github.com/blomma-dev/pynventory/issues)
 - Pull request discussions -> keep them on the PR page
 - Quick questions -> open an issue with the `question` label
 - Team discussion -> Discord
@@ -102,7 +104,7 @@ Common labels:
 - `good first issue` - suitable for new contributors
 - `help wanted` - extra attention is needed
 
-Keep the [project board](https://github.com/users/blomma-dev/projects/2) updated so it matches the status of your work.
+Keep the [[project board](https://github.com/users/blomma-dev/projects/2)](https://github.com/users/blomma-dev/projects/2) updated so it matches the status of your work.
 
 ---
 
