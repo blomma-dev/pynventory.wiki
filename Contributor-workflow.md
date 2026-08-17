@@ -5,7 +5,7 @@ For Git command reference, see [Git commands](Git-commands).
 ## Before you start
 
 - [Set up the project locally](Getting-started)
-- [[Configure your Git identity](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
+- [Configure your Git identity](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
 
 To configure your Git identity:
 
@@ -14,7 +14,7 @@ git config --global user.name "Your Name"
 git config --global user.email "your-email@example.com"
 ```
 
-Use a private email if you want to keep your address hidden. GitHub provides one: [[GitHub private email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github).
+Use a private email if you want to keep your address hidden. GitHub provides one: [GitHub private email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address#setting-your-commit-email-address-on-github)
 
 ---
 
@@ -29,7 +29,7 @@ Recommended flow:
 1. Check if an issue already exists.
 2. If no issue exists, create one.
 3. Add the correct label.
-4. Link the issue to the [[project board](https://github.com/users/blomma-dev/projects/2)](https://github.com/users/blomma-dev/projects/2).
+4. Link the issue to the [project board](https://github.com/users/blomma-dev/projects/2).
 5. Create the branch from the issue's **Development** section.
 6. Work on that branch.
 7. Open a pull request back to `master`.
@@ -90,7 +90,7 @@ At least one other contributor must review your pull request before it can be me
 
 ## Communication
 
-- Ideas, bugs, and feature requests -> [[GitHub Issues](https://github.com/blomma-dev/pynventory/issues)](https://github.com/blomma-dev/pynventory/issues)
+- Ideas, bugs, and feature requests -> [GitHub Issues](https://github.com/blomma-dev/pynventory/issues)
 - Pull request discussions -> keep them on the PR page
 - Quick questions -> open an issue with the `question` label
 - Team discussion -> Discord
@@ -104,7 +104,7 @@ Common labels:
 - `good first issue` - suitable for new contributors
 - `help wanted` - extra attention is needed
 
-Keep the [[project board](https://github.com/users/blomma-dev/projects/2)](https://github.com/users/blomma-dev/projects/2) updated so it matches the status of your work.
+Keep the [project board](https://github.com/users/blomma-dev/projects/2) updated so it matches the status of your work.
 
 ---
 
