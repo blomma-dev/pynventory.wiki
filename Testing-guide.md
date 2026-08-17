@@ -123,7 +123,9 @@ Be honest. If you did not test something, say so.
 
 ## Automated testing
 
-Automated tests should cover behavior that is important or easy to break. The current test suite includes validation tests for non-negative numbers in `tests/test_validators.py`.
+Automated tests should cover behavior that is important or easy to break. The current test suite 
+includes validation tests for non-negative numbers in `tests/test_validators.py`, and coverage for 
+the `Product` class in `tests/test_models.py`.
 
 Run the full suite with:
 
